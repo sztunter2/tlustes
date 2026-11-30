@@ -5334,7 +5334,7 @@ crypto,MSTRX-USD,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 
 crypto,MX-USD,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[31, 26, 24, 13, 4]","[2, 2, 2, 2, 2]",True,0.14
 crypto,NEAR-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[33, 31, 29, 14, 9]","[2, 2, 2, 2, 2]",True,0.14
 crypto,NEAR,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[152, 99, 71, 24, 15]","[2, 2, 2, 2, 2]",True,0.14
-crypto,NEO-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[68, 57, 39, 36, 31]","[2, 2, 2, 2, 2]",True,0.14
+crypto,NEO-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[57, 39, 36, 31, 1]","[2, 2, 2, 2, 2]",True,0.14
 crypto,NEO,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[76, 34, 25, 24, 1]","[2, 2, 2, 2, 2]",True,0.14
 crypto,NEX39965-USD,1w,,,,True,0.14
 crypto,NEXO-USD,1w,"['RSI_OVERSOLD', 'hammer', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[45, 44, 40, 31, 2]","[2, 2, 2, 2, 2]",True,0.14
@@ -5463,9 +5463,9 @@ crypto,YFI-USD,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing'
 crypto,YZY-USD,1w,['engulfing'],[51],[2],True,0.14
 crypto,ZAMA-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[32, 16, 14, 12, 10]","[2, 2, 2, 2, 2]",True,0.14
 crypto,ZANO-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[38, 31, 29, 22, 5]","[2, 2, 2, 2, 2]",True,0.14
-crypto,ZBCN-USD,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[72, 28, 19, 16, 12]","[2, 2, 2, 2, 2]",True,0.14
-crypto,ZCAT-USD,1w,,,,True,0.14
-crypto,ZEC-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[68, 66, 29, 14, 9]","[2, 2, 2, 2, 2]",True,0.14
+crypto,ZBCN-USD,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'hammer']","[28, 19, 16, 12, 1]","[2, 2, 2, 2, 2]",True,0.14
+crypto,ZCAT-USD,1w,['engulfing'],[1],[2],True,0.14
+crypto,ZEC-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[66, 29, 14, 9, 1]","[2, 2, 2, 2, 2]",True,0.14
 crypto,ZEN-USD,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[107, 103, 95, 62, 16]","[2, 2, 2, 2, 2]",True,0.14
 crypto,ZETA-USD,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[34, 27, 24, 14, 12]","[2, 2, 2, 2, 2]",True,0.14
 crypto,ZIG-USD,1w,"['engulfing', 'rebound', 'engulfing', 'engulfing', 'engulfing']","[78, 77, 62, 16, 12]","[2, 2, 2, 2, 2]",True,0.14
@@ -7146,14 +7146,14 @@ europe,ADDT-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engul
 europe,ADEN.SW,1w,"['engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[57, 52, 38, 34, 4]","[2, 2, 4, 2, 2]",True,0.2
 europe,ADGYO.IS,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[65, 47, 43, 17, 15]","[2, 2, 2, 2, 2]",False,1.0
 europe,ADM.L,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[143, 124, 54, 46, 24]","[2, 2, 2, 4, 2]",True,0.2
-europe,ADMIE.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'hammer']","[61, 41, 30, 29, 12]","[2, 2, 2, 2, 2]",True,0.2
+europe,ADMIE.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'hammer']","[60, 40, 29, 28, 11]","[2, 2, 2, 2, 2]",False,1.0
 europe,ADP.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'hammer, engulfing']","[87, 52, 29, 15, 14]","[2, 2, 2, 2, 2]",True,0.2
 europe,ADS.DE,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'hammer', 'inverted_hammer']","[37, 26, 24, 16, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,ADV.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'piercing_line', 'RSI_OVERSOLD', 'hammer']","[26, 8, 7, 3, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,ADYEN.AS,1w,"['RSI_OVERSOLD', 'inverted_hammer', 'RSI_OVERSOLD', 'inverted_hammer', 'engulfing']","[43, 39, 38, 37, 29]","[4, 2, 2, 2, 2]",True,0.2
 europe,AED.BR,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'engulfing']","[97, 87, 77, 29, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,AEDAS.MC,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[208, 152, 98, 87, 13]","[4, 2, 2, 2, 2]",True,0.2
-europe,AEGN.AT,1w,"['hammer', 'hammer', 'inverted_hammer', 'engulfing', 'piercing_line']","[140, 107, 106, 95, 46]","[2, 2, 2, 2, 2]",True,0.2
+europe,AEGN.AT,1w,"['hammer', 'hammer', 'inverted_hammer', 'engulfing', 'piercing_line']","[139, 106, 105, 94, 45]","[2, 2, 2, 2, 2]",False,1.0
 europe,AENA.MC,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[144, 142, 137, 132, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,AEP.L,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[77, 74, 73, 65, 54]","[2, 2, 2, 2, 2]",True,0.2
 europe,AERO.SW,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[73, 70, 66, 46, 23]","[2, 2, 2, 2, 2]",True,0.2
@@ -7170,7 +7170,7 @@ europe,AGS.BR,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'en
 europe,AGT.L,1w,"['inverted_hammer', 'RSI_OVERSOLD', 'piercing_line', 'engulfing', 'engulfing']","[90, 88, 65, 46, 2]","[2, 5, 2, 2, 2]",True,0.2
 europe,AHGAZ.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[189, 144, 46, 30, 14]","[2, 2, 2, 2, 2]",False,1.0
 europe,AI.PA,1w,"['engulfing', 'hammer', 'piercing_line', 'engulfing', 'engulfing']","[92, 48, 39, 37, 27]","[2, 2, 2, 2, 2]",True,0.2
-europe,AIA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[112, 98, 90, 87, 13]","[2, 2, 2, 2, 2]",True,0.2
+europe,AIA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[111, 97, 89, 86, 12]","[2, 2, 2, 2, 2]",False,1.0
 europe,AIE.L,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'inverted_hammer, RSI_OVERSOLD']","[90, 68, 45, 44, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,AIR.PA,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[148, 99, 37, 20, 5]","[2, 2, 4, 2, 2]",True,0.2
 europe,AIXA.DE,1w,"['piercing_line', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[44, 37, 35, 12, 10]","[2, 2, 2, 2, 2]",True,0.2
@@ -7181,7 +7181,7 @@ europe,AKE.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'hammer']","
 europe,AKRBP.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[129, 96, 83, 43, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,AKSA.IS,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[180, 101, 65, 63, 33]","[2, 2, 2, 2, 2]",False,1.0
 europe,AKSO.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[68, 63, 59, 39, 33]","[2, 2, 2, 2, 2]",True,0.2
-europe,AKTIA.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[217, 213, 165, 77, 39]","[2, 2, 2, 2, 2]",True,0.2
+europe,AKTIA.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[216, 212, 164, 76, 38]","[2, 2, 2, 2, 2]",False,1.0
 europe,AKZA.AS,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[99, 76, 57, 52, 38]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALARK.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[84, 63, 52, 43, 4]","[2, 2, 2, 2, 2]",False,1.0
 europe,ALC.SW,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[63, 48, 42, 25, 24]","[4, 2, 2, 2, 2]",True,0.2
@@ -7195,10 +7195,10 @@ europe,ALK-B.CO,1w,"['engulfing', 'engulfing', 'piercing_line', 'engulfing', 'ha
 europe,ALLEI.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[46, 37, 27, 23, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALLN.SW,1w,"['engulfing', 'engulfing', 'piercing_line', 'inverted_hammer', 'RSI_OVERSOLD']","[138, 97, 87, 13, 10]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALM.MC,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[60, 20, 14, 12, 7]","[2, 2, 2, 2, 2]",True,0.2
-europe,ALMA.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'hammer', 'engulfing']","[115, 111, 68, 54, 53]","[2, 2, 2, 2, 2]",True,0.2
+europe,ALMA.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'hammer', 'engulfing']","[114, 110, 67, 53, 52]","[2, 2, 2, 2, 2]",False,1.0
 europe,ALMB.CO,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 96, 34, 29, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALO.PA,1w,"['inverted_hammer', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD']","[39, 37, 34, 24, 5]","[2, 2, 4, 2, 4]",True,0.2
-europe,ALPHA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer']","[51, 45, 39]","[2, 2, 2]",True,0.2
+europe,ALPHA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer']","[50, 44, 38]","[2, 2, 2]",False,1.0
 europe,ALSYDB.CO,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[110, 109, 105, 76, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALTA.PA,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[24, 16, 13, 11, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,ALTR.LS,1w,"['piercing_line', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD']","[44, 41, 30, 9, 3]","[2, 2, 2, 4, 2]",True,0.2
@@ -7298,7 +7298,7 @@ europe,BEI.DE,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'piercing_li
 europe,BEIA-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[73, 54, 51, 15, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,BEKB.BR,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[37, 17, 15, 7, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,BEKN.SW,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[126, 93, 59, 37, 9]","[2, 2, 2, 2, 2]",True,0.2
-europe,BELA.AT,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'piercing_line', 'engulfing']","[51, 44, 38, 37, 21]","[2, 2, 2, 2, 2]",True,0.2
+europe,BELA.AT,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'piercing_line', 'engulfing']","[50, 43, 37, 36, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,BELL.SW,1w,"['inverted_hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[46, 42, 39, 26, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,BESI.AS,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[109, 87, 39, 26, 10]","[2, 4, 2, 2, 2]",True,0.2
 europe,BETS-B.ST,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[47, 38, 35, 14, 7]","[4, 2, 2, 2, 2]",True,0.2
@@ -7318,7 +7318,7 @@ europe,BIOG-B.ST,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 
 europe,BIOMAR.CO,1w,['engulfing'],[12],[2],True,0.2
 europe,BION.SW,1w,"['hammer', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[129, 126, 99, 88, 20]","[2, 2, 2, 4, 2]",True,0.2
 europe,BIRG.IR,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[51, 39, 37, 29, 26]","[2, 2, 2, 2, 2]",True,0.2
-europe,BITTI.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[156, 142, 135, 82, 74]","[2, 2, 2, 2, 2]",True,0.2
+europe,BITTI.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[155, 141, 134, 81, 73]","[2, 2, 2, 2, 2]",False,1.0
 europe,BKG.L,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[70, 52, 36, 35, 5]","[2, 2, 4, 2, 2]",True,0.2
 europe,BKT.MC,1w,"['engulfing', 'engulfing', 'piercing_line', 'engulfing', 'engulfing']","[293, 281, 248, 223, 138]","[2, 2, 2, 2, 2]",True,0.2
 europe,BLND.L,1w,"['inverted_hammer', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[139, 97, 66, 36, 26]","[2, 2, 2, 2, 2]",True,0.2
@@ -7333,7 +7333,7 @@ europe,BNOR.OL,1w,"['inverted_hammer', 'piercing_line', 'hammer', 'engulfing', '
 europe,BNP.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[106, 105, 99, 31, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,BNR.DE,1w,"['hammer', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[177, 149, 92, 60, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,BNZL.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[81, 76, 48, 27, 24]","[2, 2, 2, 2, 2]",True,0.2
-europe,BOCHGR.AT,1w,"['engulfing', 'inverted_hammer', 'engulfing']","[46, 37, 36]","[2, 2, 2]",True,0.2
+europe,BOCHGR.AT,1w,"['engulfing', 'inverted_hammer', 'engulfing']","[45, 36, 35]","[2, 2, 2]",False,1.0
 europe,BOL.PA,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'piercing_line']","[107, 92, 87, 76, 34]","[2, 2, 2, 2, 2]",True,0.2
 europe,BOL.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[147, 116, 96, 92, 46]","[2, 2, 2, 2, 2]",True,0.2
 europe,BONEX.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[180, 163, 79, 57, 41]","[2, 2, 2, 4, 2]",True,0.2
@@ -7368,7 +7368,7 @@ europe,BWLPG.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing
 europe,BWY.L,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[60, 52, 51, 43, 37]","[2, 2, 2, 2, 4]",True,0.2
 europe,BYG.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[78, 64, 54, 24, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,BYIT.L,1w,"['engulfing', 'piercing_line', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[90, 87, 74, 37, 12]","[2, 2, 4, 4, 2]",True,0.2
-europe,BYLOT.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[224, 183, 154, 150, 87]","[2, 2, 2, 2, 2]",True,0.2
+europe,BYLOT.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[223, 182, 153, 149, 86]","[2, 2, 2, 2, 2]",False,1.0
 europe,BZU.MI,1w,"['hammer', 'piercing_line', 'engulfing', 'piercing_line', 'hammer']","[70, 44, 38, 26, 11]","[2, 2, 2, 2, 2]",True,0.2
 europe,C5H.IR,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[155, 148, 44, 12, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,CA.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[110, 97, 63, 32, 27]","[2, 2, 2, 2, 2]",True,0.2
@@ -7411,7 +7411,7 @@ europe,CLNX.MC,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'e
 europe,CMB.MI,1w,"['piercing_line', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[87, 63, 42, 37, 32]","[2, 4, 2, 2, 2]",True,0.2
 europe,CMBT.BR,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[88, 70, 58, 45, 34]","[2, 2, 2, 2, 2]",True,0.2
 europe,CMCX.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[87, 76, 51, 43, 27]","[2, 2, 2, 2, 2]",True,0.2
-europe,CMFC.AT,1w,,,,True,0.2
+europe,CMFC.AT,1w,,,,False,1.0
 europe,CNA.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[94, 69, 41, 39, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,COA.L,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[97, 88, 76, 41, 36]","[2, 4, 2, 2, 2]",True,0.2
 europe,COFA.PA,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[99, 76, 46, 26, 18]","[2, 2, 2, 2, 2]",True,0.2
@@ -7433,7 +7433,7 @@ europe,CRBN.AS,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'piercing_line', '
 europe,CRBP2.PA,1w,"['engulfing', 'engulfing', 'piercing_line', 'engulfing', 'engulfing']","[65, 60, 39, 30, 23]","[2, 2, 2, 2, 2]",True,0.2
 europe,CRDA.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[60, 44, 41, 26, 16]","[2, 2, 2, 2, 2]",True,0.2
 europe,CRED-A.ST,1w,"['RSI_OVERSOLD', 'engulfing', 'hammer', 'hammer', 'engulfing']","[165, 157, 142, 48, 29]","[2, 2, 2, 2, 2]",True,0.2
-europe,CREDIA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[105, 95, 37, 29, 10]","[4, 2, 2, 2, 2]",True,0.2
+europe,CREDIA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[104, 94, 36, 28, 9]","[4, 2, 2, 2, 2]",False,1.0
 europe,CRL.MI,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[123, 77, 56, 52, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,CS.PA,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[109, 99, 90, 79, 14]","[2, 2, 2, 2, 2]",True,0.2
 europe,CSN.L,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'inverted_hammer', 'piercing_line']","[92, 54, 51, 11, 8]","[2, 2, 2, 2, 2]",True,0.2
@@ -7509,13 +7509,13 @@ europe,EL.RO,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']"
 europe,ELE.MC,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[130, 82, 71, 39, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,ELEC.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[171, 157, 110, 71, 39]","[2, 2, 2, 2, 2]",True,0.2
 europe,ELG.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[76, 57, 37, 14, 2]","[2, 2, 2, 2, 2]",True,0.2
-europe,ELHA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[91, 65, 56, 45, 14]","[2, 2, 2, 2, 2]",True,0.2
+europe,ELHA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[90, 64, 55, 44, 13]","[2, 2, 2, 2, 2]",False,1.0
 europe,ELI.BR,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[98, 95, 92, 81, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,ELIS.PA,1w,"['piercing_line', 'engulfing', 'engulfing', 'piercing_line', 'hammer']","[87, 81, 76, 26, 11]","[2, 2, 2, 2, 4]",True,0.2
-europe,ELISA.HE,1w,"['RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'hammer']","[54, 41, 37, 23, 2]","[2, 2, 2, 4, 2]",True,0.2
+europe,ELISA.HE,1w,"['RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'hammer']","[53, 40, 36, 22, 1]","[2, 2, 2, 4, 2]",False,1.0
 europe,ELK.OL,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'hammer']","[61, 37, 35, 29, 10]","[2, 2, 2, 2, 2]",True,0.2
 europe,ELM.L,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[83, 79, 33, 29, 27]","[2, 2, 2, 2, 2]",True,0.2
-europe,ELPE.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[70, 47, 36, 25, 10]","[2, 2, 2, 2, 2]",True,0.2
+europe,ELPE.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[69, 46, 35, 24, 9]","[2, 2, 2, 2, 2]",False,1.0
 europe,ELUX-B.ST,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[99, 45, 29, 22, 6]","[2, 2, 4, 2, 2]",True,0.2
 europe,EMBRAC-B.ST,1w,"['RSI_OVERSOLD', 'inverted_hammer', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[185, 143, 116, 87, 48]","[4, 2, 2, 2, 2]",True,0.2
 europe,EMEIS.PA,1w,"['engulfing', 'hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[97, 51, 10, 7, 2]","[2, 2, 4, 2, 2]",True,0.2
@@ -7549,9 +7549,9 @@ europe,ERG.MI,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']
 europe,ERIC-B.ST,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'engulfing']","[105, 97, 64, 33, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,ESCT.L,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'engulfing']","[156, 152, 145, 65, 59]","[2, 2, 2, 2, 2]",True,0.2
 europe,ESSITY-B.ST,1w,"['hammer', 'hammer', 'hammer', 'engulfing', 'engulfing']","[89, 63, 52, 48, 2]","[2, 2, 2, 2, 2]",True,0.2
-europe,ETE.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[165, 139, 45, 37, 29]","[2, 2, 2, 2, 2]",True,0.2
+europe,ETE.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[164, 138, 44, 36, 28]","[2, 2, 2, 2, 2]",False,1.0
 europe,ETL.PA,1w,"['RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[149, 134, 103, 77, 17]","[2, 2, 4, 2, 2]",True,0.2
-europe,EUROB.AT,1w,"['hammer', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[231, 211, 165, 37, 31]","[4, 2, 2, 2, 2]",True,0.2
+europe,EUROB.AT,1w,"['hammer', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[230, 210, 164, 36, 30]","[4, 2, 2, 2, 2]",False,1.0
 europe,EUZ.DE,1w,"['engulfing', 'hammer', 'engulfing', 'piercing_line', 'engulfing']","[100, 91, 79, 37, 23]","[2, 2, 2, 2, 2]",True,0.2
 europe,EVD.DE,1w,"['hammer', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'hammer']","[42, 41, 38, 29, 14]","[2, 2, 2, 2, 2]",True,0.2
 europe,EVK.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'hammer', 'engulfing']","[105, 53, 37, 26, 11]","[2, 2, 2, 2, 2]",True,0.2
@@ -7585,7 +7585,7 @@ europe,FGP.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing
 europe,FGR.PA,1w,"['engulfing', 'inverted_hammer', 'piercing_line', 'engulfing', 'RSI_OVERSOLD']","[190, 165, 129, 76, 10]","[2, 2, 2, 2, 4]",True,0.2
 europe,FGT.L,1w,"['engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[68, 66, 44, 29, 23]","[2, 2, 2, 2, 2]",True,0.2
 europe,FHZN.SW,1w,"['inverted_hammer', 'hammer', 'engulfing', 'hammer', 'RSI_OVERSOLD']","[57, 34, 29, 16, 9]","[2, 2, 2, 2, 2]",True,0.2
-europe,FIA1S.HE,1w,"['RSI_OVERSOLD', 'inverted_hammer, RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[165, 131, 126, 101, 29]","[4, 4, 2, 2, 2]",True,0.2
+europe,FIA1S.HE,1w,"['RSI_OVERSOLD', 'inverted_hammer, RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[164, 130, 125, 100, 28]","[4, 4, 2, 2, 2]",False,1.0
 europe,FIE.DE,1w,"['engulfing', 'engulfing', 'piercing_line', 'inverted_hammer', 'engulfing']","[117, 92, 87, 61, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,FII.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[103, 92, 74, 37, 32]","[2, 2, 2, 2, 2]",True,0.2
 europe,FLOW.AS,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[166, 163, 133, 109, 62]","[4, 2, 2, 2, 2]",True,0.2
@@ -7594,7 +7594,7 @@ europe,FME.DE,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']
 europe,FMONC.PA,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[97, 50, 49, 47, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,FNAC.PA,1w,"['engulfing', 'piercing_line', 'hammer', 'hammer', 'engulfing']","[68, 46, 44, 40, 1]","[2, 2, 2, 2, 2]",True,0.2
 europe,FNTN.DE,1w,"['hammer', 'hammer', 'hammer', 'engulfing', 'engulfing']","[32, 23, 17, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
-europe,FORTUM.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[42, 39, 23, 17, 5]","[2, 2, 2, 2, 2]",True,0.2
+europe,FORTUM.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[41, 38, 22, 16, 4]","[2, 2, 2, 2, 2]",False,1.0
 europe,FOUR.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[85, 56, 48, 42, 31]","[2, 2, 2, 2, 2]",True,0.2
 europe,FPAR-D.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[148, 145, 116, 46, 23]","[2, 2, 2, 2, 5]",True,0.2
 europe,FPE3.DE,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[38, 37, 32, 14, 11]","[4, 2, 2, 2, 2]",True,0.2
@@ -7606,7 +7606,7 @@ europe,FREY.PA,1w,"['inverted_hammer', 'hammer', 'RSI_OVERSOLD', 'hammer', 'inve
 europe,FRO.OL,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[93, 87, 78, 61, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,FRVIA.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[72, 59, 46, 21, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,FSG.L,1w,"['hammer', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[122, 105, 72, 36, 21]","[2, 2, 2, 2, 2]",True,0.2
-europe,FSKRS.HE,1w,"['piercing_line', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[78, 72, 59, 52, 49]","[2, 2, 2, 2, 2]",True,0.2
+europe,FSKRS.HE,1w,"['piercing_line', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[77, 71, 58, 51, 48]","[2, 2, 2, 2, 2]",False,1.0
 europe,FSV.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[97, 76, 73, 42, 24]","[2, 2, 2, 2, 2]",True,0.2
 europe,FUR.AS,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[83, 57, 33, 8, 7]","[2, 2, 2, 2, 2]",True,0.2
 europe,G.MI,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[157, 144, 105, 39, 34]","[2, 2, 2, 2, 2]",True,0.2
@@ -7624,7 +7624,7 @@ europe,GCP.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing
 europe,GDS.PA,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[113, 95, 31, 19, 4]","[4, 2, 2, 2, 4]",True,0.2
 europe,GDWN.L,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[59, 44, 41, 30, 18]","[2, 2, 2, 2, 2]",True,0.2
 europe,GEBN.SW,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[70, 57, 55, 16, 2]","[2, 2, 2, 2, 2]",True,0.2
-europe,GEKTERNA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'hammer']","[107, 76, 54, 42, 29]","[2, 2, 2, 2, 2]",True,0.2
+europe,GEKTERNA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'hammer']","[106, 75, 53, 41, 28]","[2, 2, 2, 2, 2]",False,1.0
 europe,GEN.L,1w,"['RSI_OVERSOLD', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[100, 39, 29, 26, 8]","[4, 2, 2, 2, 2]",True,0.2
 europe,GEST.MC,1w,"['RSI_OVERSOLD', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[138, 117, 44, 37, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,GET.PA,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'piercing_line']","[105, 99, 97, 72, 37]","[2, 2, 2, 2, 2]",True,0.2
@@ -7681,7 +7681,7 @@ europe,HFG.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'ha
 europe,HFG.L,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'piercing_line']","[76, 66, 59, 29, 12]","[2, 4, 2, 2, 2]",True,0.2
 europe,HGT.L,1w,"['inverted_hammer', 'engulfing', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[151, 129, 122, 43, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,HHFA.DE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[188, 164, 123, 86, 67]","[2, 2, 2, 2, 2]",False,1.0
-europe,HIAB.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[122, 111, 44, 33, 31]","[2, 2, 2, 2, 2]",True,0.2
+europe,HIAB.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[121, 110, 43, 32, 30]","[2, 2, 2, 2, 2]",False,1.0
 europe,HICL.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[104, 36, 29, 12, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,HIK.L,1w,"['hammer', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'hammer']","[103, 64, 58, 40, 27]","[2, 2, 2, 2, 2]",True,0.2
 europe,HILS.L,1w,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[70, 39, 29, 15, 12]","[2, 2, 2, 2, 2]",True,0.2
@@ -7709,7 +7709,7 @@ europe,HTG.L,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'inverted_hammer'
 europe,HTWS.L,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[128, 97, 91, 76, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,HUBN.SW,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[164, 135, 117, 67, 7]","[2, 2, 2, 2, 2]",True,0.2
 europe,HUFV-A.ST,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[48, 24, 9, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
-europe,HUH1V.HE,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[78, 76, 55, 37, 21]","[2, 2, 2, 2, 2]",True,0.2
+europe,HUH1V.HE,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[77, 75, 54, 36, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,HUSQ-B.ST,1w,"['engulfing', 'RSI_OVERSOLD', 'piercing_line', 'hammer', 'engulfing']","[76, 39, 37, 24, 8]","[2, 4, 2, 2, 2]",True,0.2
 europe,HVPE.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[55, 39, 30, 20, 7]","[2, 2, 2, 2, 2]",True,0.2
 europe,HWDN.L,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'inverted_hammer']","[59, 55, 44, 27, 15]","[2, 2, 2, 2, 2]",True,0.2
@@ -7729,7 +7729,7 @@ europe,IFCN.SW,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engu
 europe,IFX.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[96, 85, 83, 26, 10]","[2, 2, 2, 2, 2]",True,0.2
 europe,IG.MI,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[166, 165, 160, 78, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,IGG.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[76, 72, 40, 15, 10]","[2, 2, 2, 2, 4]",True,0.2
-europe,IGN1L.VS,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[185, 157, 96, 89, 85]","[2, 4, 2, 2, 2]",True,0.2
+europe,IGN1L.VS,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[184, 156, 95, 88, 84]","[2, 4, 2, 2, 2]",False,1.0
 europe,IHG.L,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[57, 37, 29, 22, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,IHP.L,1w,"['engulfing', 'inverted_hammer', 'piercing_line', 'engulfing', 'engulfing']","[106, 90, 54, 31, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,III.L,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[45, 38, 36, 26, 20]","[2, 4, 2, 2, 2]",True,0.2
@@ -7795,20 +7795,20 @@ europe,JST.DE,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'pierc
 europe,JUN3.DE,1w,"['piercing_line', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[194, 165, 145, 133, 97]","[2, 2, 2, 2, 2]",True,0.2
 europe,JUP.L,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'piercing_line', 'engulfing']","[121, 113, 112, 98, 36]","[2, 2, 2, 2, 2]",True,0.2
 europe,JYSK.CO,1w,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[39, 38, 34, 26, 23]","[2, 2, 2, 2, 2]",True,0.2
-europe,KALMAR.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[120, 116, 85, 76, 46]","[2, 2, 2, 2, 2]",True,0.2
+europe,KALMAR.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[119, 115, 84, 75, 45]","[2, 2, 2, 2, 2]",False,1.0
 europe,KAP.IL,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[127, 112, 87, 79, 15]","[2, 2, 4, 2, 2]",True,0.2
-europe,KARE.AT,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[133, 92, 37, 32, 28]","[2, 2, 2, 2, 2]",True,0.2
+europe,KARE.AT,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[132, 91, 36, 31, 27]","[2, 2, 2, 2, 2]",False,1.0
 europe,KARN.SW,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[152, 123, 88, 85, 15]","[2, 2, 4, 2, 2]",True,0.2
 europe,KBC.BR,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[55, 45, 26, 23, 5]","[2, 2, 2, 2, 2]",True,0.2
 europe,KBHL.CO,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[87, 69, 27, 14, 3]","[2, 2, 4, 2, 2]",True,0.2
 europe,KBX.DE,1w,"['engulfing', 'hammer, engulfing', 'engulfing', 'engulfing', 'engulfing']","[167, 156, 99, 23, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,KCHOL.IS,1w,"['hammer', 'inverted_hammer', 'engulfing', 'hammer', 'engulfing']","[95, 86, 38, 21, 4]","[2, 2, 2, 2, 2]",False,1.0
-europe,KCR.HE,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[175, 162, 144, 37, 29]","[2, 2, 2, 2, 2]",True,0.2
-europe,KEMIRA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[92, 44, 37, 29, 21]","[2, 2, 2, 2, 2]",True,0.2
+europe,KCR.HE,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[174, 161, 143, 36, 28]","[2, 2, 2, 2, 2]",False,1.0
+europe,KEMIRA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[91, 43, 36, 28, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,KENT.IS,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'inverted_hammer', 'engulfing']","[83, 63, 40, 39, 33]","[2, 2, 2, 4, 2]",False,1.0
 europe,KER.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[31, 26, 21, 7, 5]","[2, 2, 2, 2, 2]",True,0.2
-europe,KESKOA.HE,1w,"['piercing_line', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'hammer']","[248, 239, 220, 122, 112]","[2, 2, 2, 2, 2]",True,0.2
-europe,KESKOB.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[88, 57, 43, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
+europe,KESKOA.HE,1w,"['piercing_line', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'hammer']","[247, 238, 219, 121, 111]","[2, 2, 2, 2, 2]",False,1.0
+europe,KESKOB.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[87, 56, 42, 4, 1]","[2, 2, 2, 2, 2]",False,1.0
 europe,KGF.L,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[41, 29, 27, 26, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,KGH.L,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[201, 167, 152, 96, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,KGX.DE,1w,"['inverted_hammer', 'engulfing', 'piercing_line', 'engulfing', 'engulfing']","[218, 217, 194, 156, 15]","[2, 2, 2, 2, 2]",True,0.2
@@ -7818,13 +7818,13 @@ europe,KIT.OL,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'en
 europe,KLNMA.IS,1w,"['hammer', 'hammer', 'hammer', 'RSI_OVERSOLD', 'piercing_line']","[106, 101, 98, 93, 68]","[2, 2, 2, 4, 2]",False,1.0
 europe,KLR.L,1w,"['piercing_line', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[56, 51, 40, 37, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,KLRHO.IS,1w,"['engulfing', 'engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing']","[64, 33, 28, 9, 4]","[2, 2, 2, 4, 2]",False,1.0
-europe,KNEBV.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[51, 30, 16, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
+europe,KNEBV.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[50, 29, 15, 4, 1]","[2, 2, 2, 2, 2]",False,1.0
 europe,KNIN.SW,1w,"['RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[61, 44, 40, 37, 17]","[2, 2, 2, 2, 2]",True,0.2
 europe,KNOS.L,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[68, 64, 63, 56, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,KOG.OL,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[87, 36, 31, 29, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,KPN.AS,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[52, 51, 39, 24, 11]","[2, 2, 2, 2, 2]",True,0.2
 europe,KRDMB.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[78, 76, 67, 63, 7]","[2, 2, 2, 2, 2]",False,1.0
-europe,KRI.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[189, 159, 156, 122, 1]","[2, 2, 2, 2, 2]",True,0.2
+europe,KRI.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'piercing_line']","[226, 188, 158, 155, 121]","[2, 2, 2, 2, 2]",False,1.0
 europe,KRN.DE,1w,"['hammer', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[114, 107, 95, 74, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,KRX.IR,1w,"['inverted_hammer', 'piercing_line', 'engulfing', 'engulfing', 'hammer']","[105, 99, 85, 66, 23]","[2, 2, 2, 2, 2]",True,0.2
 europe,KRZ.IR,1w,"['hammer', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[55, 34, 32, 12, 4]","[2, 2, 2, 2, 2]",True,0.2
@@ -7833,8 +7833,8 @@ europe,KTLEV.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing']","[139,
 europe,KTN.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[165, 155, 115, 109, 22]","[2, 2, 2, 2, 2]",True,0.2
 europe,KWS.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[79, 46, 37, 16, 13]","[2, 2, 2, 2, 2]",True,0.2
 europe,LAGR-B.ST,1w,"['hammer', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[169, 165, 143, 45, 29]","[2, 2, 2, 2, 2]",True,0.2
-europe,LAMDA.AT,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[123, 116, 104, 45, 14]","[2, 2, 2, 2, 2]",True,0.2
-europe,LAMPS.AT,1w,"['hammer', 'hammer', 'hammer', 'hammer', 'engulfing']","[95, 71, 68, 38, 27]","[2, 2, 2, 2, 2]",True,0.2
+europe,LAMDA.AT,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[122, 115, 103, 44, 13]","[2, 2, 2, 2, 2]",False,1.0
+europe,LAMPS.AT,1w,"['hammer', 'hammer', 'hammer', 'hammer', 'engulfing']","[94, 70, 67, 37, 26]","[2, 2, 2, 2, 2]",False,1.0
 europe,LAND.L,1w,"['engulfing', 'hammer', 'hammer', 'engulfing', 'engulfing']","[169, 145, 113, 112, 97]","[2, 2, 2, 2, 2]",True,0.2
 europe,LAND.SW,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'piercing_line', 'engulfing']","[99, 95, 87, 39, 21]","[2, 4, 2, 2, 2]",True,0.2
 europe,LATO-B.ST,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'hammer']","[44, 39, 23, 21, 16]","[2, 2, 2, 2, 2]",True,0.2
@@ -7842,7 +7842,7 @@ europe,LDO.MI,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfin
 europe,LEG.DE,1w,"['engulfing', 'hammer', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[88, 82, 77, 9, 5]","[2, 2, 2, 2, 2]",True,0.2
 europe,LGEN.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[157, 142, 112, 105, 99]","[2, 2, 2, 2, 2]",True,0.2
 europe,LHA.DE,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[129, 76, 58, 29, 7]","[2, 2, 2, 2, 2]",True,0.2
-europe,LHV1T.TL,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD']","[58, 52, 40, 8, 2]","[4, 2, 2, 2, 2]",True,0.2
+europe,LHV1T.TL,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD']","[57, 51, 39, 7, 1]","[4, 2, 2, 2, 2]",False,1.0
 europe,LI.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 97, 26, 24, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,LIAB.ST,1w,"['engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[105, 93, 24, 23, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,LIFCO-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 51, 44, 24, 5]","[2, 2, 2, 2, 2]",True,0.2
@@ -7862,7 +7862,7 @@ europe,LRE.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing
 europe,LSEG.L,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[93, 71, 65, 59, 2]","[2, 4, 2, 2, 2]",True,0.2
 europe,LSG.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[79, 51, 45, 42, 17]","[2, 2, 2, 2, 2]",True,0.2
 europe,LTMC.MI,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[74, 38, 37, 31, 7]","[2, 2, 2, 2, 2]",True,0.2
-europe,LUMO.HE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[80, 39, 31, 24, 2]","[2, 2, 2, 2, 2]",True,0.2
+europe,LUMO.HE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[79, 38, 30, 23, 1]","[2, 2, 2, 2, 2]",False,1.0
 europe,LUND-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[106, 99, 60, 29, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,LWDB.L,1w,"['hammer', 'engulfing', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD']","[167, 157, 99, 90, 88]","[2, 2, 2, 2, 2]",True,0.2
 europe,LXS.DE,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'engulfing']","[52, 44, 39, 38, 37]","[2, 2, 4, 4, 2]",True,0.2
@@ -7871,7 +7871,7 @@ europe,MAB.L,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']"
 europe,MAERSK-A.CO,1w,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[64, 60, 45, 43, 38]","[2, 2, 2, 2, 2]",True,0.2
 europe,MAERSK-B.CO,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[60, 46, 45, 43, 38]","[2, 2, 2, 2, 2]",True,0.2
 europe,MAIRE.MI,1w,"['engulfing', 'hammer', 'inverted_hammer', 'engulfing', 'engulfing']","[167, 97, 39, 37, 9]","[2, 2, 2, 2, 2]",True,0.2
-europe,MANTA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing']","[162, 87, 37, 29]","[2, 2, 2, 2]",True,0.2
+europe,MANTA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing']","[161, 86, 36, 28]","[2, 2, 2, 2]",False,1.0
 europe,MAP.MC,1w,"['engulfing', 'hammer, engulfing', 'engulfing', 'engulfing', 'engulfing']","[207, 201, 162, 97, 76]","[2, 2, 2, 2, 2]",True,0.2
 europe,MB.MI,1w,"['hammer', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[115, 105, 104, 37, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,MBB.DE,1w,"['hammer', 'engulfing', 'hammer', 'inverted_hammer', 'inverted_hammer']","[116, 99, 46, 38, 37]","[2, 2, 2, 2, 2]",True,0.2
@@ -7883,9 +7883,9 @@ europe,MEGP.L,1w,"['engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD
 europe,MEL.MC,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[201, 146, 143, 105, 93]","[2, 2, 2, 2, 2]",True,0.2
 europe,MELE.BR,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'hammer', 'inverted_hammer']","[103, 88, 55, 51, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,MERY.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[144, 42, 26, 10, 5]","[2, 2, 2, 5, 2]",True,0.2
-europe,METK.AT,1w,,,,True,0.2
-europe,METSB.HE,1w,"['hammer', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[46, 44, 37, 32, 8]","[2, 2, 2, 2, 2]",True,0.2
-europe,METSO.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[144, 128, 44, 30, 6]","[2, 2, 2, 2, 2]",True,0.2
+europe,METK.AT,1w,,,,False,1.0
+europe,METSB.HE,1w,"['hammer', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[45, 43, 36, 31, 7]","[2, 2, 2, 2, 2]",False,1.0
+europe,METSO.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[143, 127, 43, 29, 5]","[2, 2, 2, 2, 2]",False,1.0
 europe,MF.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[105, 77, 52, 44, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,MFEB.MI,1w,"['engulfing', 'inverted_hammer', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[105, 79, 77, 71, 38]","[2, 2, 2, 2, 5]",True,0.2
 europe,MGAM.L,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engulfing']","[64, 54, 41, 37, 31]","[2, 2, 2, 2, 2]",True,0.2
@@ -7942,14 +7942,14 @@ europe,NCAB.ST,1w,"['RSI_OVERSOLD', 'inverted_hammer, RSI_OVERSOLD', 'engulfing'
 europe,NCC-B.ST,1w,"['engulfing', 'hammer', 'engulfing', 'piercing_line', 'engulfing']","[93, 46, 45, 26, 15]","[2, 2, 2, 2, 2]",True,0.2
 europe,NCC.L,1w,"['hammer', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[139, 133, 92, 37, 34]","[2, 2, 2, 2, 2]",True,0.2
 europe,NCH2.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'piercing_line']","[160, 129, 123, 32, 30]","[2, 2, 2, 2, 2]",True,0.2
-europe,NDA-FI.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[96, 44, 23, 21, 15]","[2, 2, 2, 2, 2]",True,0.2
+europe,NDA-FI.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[95, 43, 22, 20, 14]","[2, 2, 2, 2, 2]",False,1.0
 europe,NDA-SE.ST,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[165, 126, 47, 44, 36]","[2, 2, 2, 2, 2]",True,0.2
 europe,NDA.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD']","[76, 74, 63, 38, 2]","[2, 2, 2, 2, 4]",True,0.2
 europe,NDX1.DE,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[122, 96, 87, 58, 39]","[2, 2, 2, 2, 2]",True,0.2
 europe,NEAG.SW,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'piercing_line']","[135, 108, 77, 75, 44]","[2, 4, 4, 2, 2]",True,0.2
 europe,NEM.DE,1w,"['piercing_line', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[76, 51, 46, 34, 29]","[2, 2, 4, 2, 2]",True,0.2
 europe,NESN.SW,1w,"['RSI_OVERSOLD', 'hammer', 'engulfing', 'engulfing', 'inverted_hammer']","[71, 64, 62, 24, 13]","[2, 2, 2, 2, 2]",True,0.2
-europe,NESTE.HE,1w,"['inverted_hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[104, 103, 94, 92, 88]","[2, 2, 4, 2, 2]",True,0.2
+europe,NESTE.HE,1w,"['inverted_hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[103, 102, 93, 91, 87]","[2, 2, 4, 2, 2]",False,1.0
 europe,NETC.CO,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[37, 34, 21, 15, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,NEWA-B.ST,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[99, 97, 77, 9, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,NEX.PA,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[139, 122, 118, 46, 39]","[2, 2, 2, 2, 2]",True,0.2
@@ -7962,7 +7962,7 @@ europe,NKT.CO,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'engu
 europe,NN.AS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[116, 99, 97, 61, 47]","[2, 2, 2, 2, 2]",True,0.2
 europe,NOBA.ST,1w,"['engulfing', 'engulfing']","[51, 29]","[2, 2]",True,0.2
 europe,NOD.OL,1w,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'engulfing', 'hammer']","[87, 85, 76, 44, 42]","[2, 2, 2, 2, 2]",True,0.2
-europe,NOKIA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[64, 62, 40, 30, 10]","[2, 2, 2, 2, 2]",True,0.2
+europe,NOKIA.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[63, 61, 39, 29, 9]","[2, 2, 2, 2, 2]",False,1.0
 europe,NOLA-B.ST,1w,"['engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[54, 39, 38, 29, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,NONG.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[94, 29, 26, 12, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,NORBT.OL,1w,"['hammer', 'engulfing', 'piercing_line', 'engulfing', 'hammer']","[134, 95, 87, 79, 2]","[2, 2, 2, 2, 2]",True,0.2
@@ -7990,16 +7990,16 @@ europe,OEM-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulf
 europe,OERL.SW,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[41, 37, 23, 21, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,OHB.DE,1w,"['hammer', 'engulfing', 'piercing_line', 'engulfing', 'engulfing']","[219, 183, 122, 103, 87]","[2, 2, 2, 2, 2]",True,0.2
 europe,ONT.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[139, 118, 34, 30, 12]","[2, 2, 2, 2, 2]",True,0.2
-europe,OPTIMA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[62, 53, 24, 23, 13]","[2, 2, 2, 2, 2]",True,0.2
+europe,OPTIMA.AT,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[61, 52, 23, 22, 12]","[2, 2, 2, 2, 2]",False,1.0
 europe,OR.PA,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[108, 105, 99, 29, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,ORA.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[55, 51, 47, 19, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,ORK.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[56, 52, 45, 37, 11]","[2, 2, 2, 2, 2]",True,0.2
-europe,ORNBV.HE,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[142, 129, 91, 82, 21]","[2, 2, 2, 2, 2]",True,0.2
+europe,ORNBV.HE,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[141, 128, 90, 81, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,OROX.MI,1w,"['engulfing', 'engulfing']","[16, 5]","[2, 2]",True,0.2
 europe,ORSTED.CO,1w,"['engulfing', 'engulfing', 'inverted_hammer, RSI_OVERSOLD', 'inverted_hammer', 'engulfing']","[90, 73, 65, 64, 15]","[2, 2, 4, 4, 2]",True,0.2
 europe,OSB.L,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'inverted_hammer']","[150, 97, 76, 68, 11]","[2, 2, 2, 2, 2]",True,0.2
 europe,OTKAR.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[166, 135, 108, 101, 39]","[2, 2, 2, 2, 2]",False,1.0
-europe,OUT1V.HE,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[46, 44, 23, 21, 3]","[2, 2, 2, 2, 2]",True,0.2
+europe,OUT1V.HE,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[45, 43, 22, 20, 2]","[2, 2, 2, 2, 2]",False,1.0
 europe,OVH.PA,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[112, 88, 34, 25, 15]","[2, 2, 2, 2, 2]",True,0.2
 europe,OVS.MI,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[165, 143, 112, 74, 44]","[2, 2, 2, 2, 2]",True,0.2
 europe,OXB.L,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[146, 92, 88, 54, 21]","[2, 4, 2, 2, 2]",True,0.2
@@ -8038,12 +8038,12 @@ europe,PNL.L,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'pie
 europe,PNN.L,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[55, 15, 9, 7, 5]","[2, 2, 4, 2, 2]",True,0.2
 europe,POLN.L,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[135, 116, 64, 40, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,POLR.L,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[136, 88, 82, 52, 21]","[2, 2, 2, 2, 2]",True,0.2
-europe,PPA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[143, 132, 112, 79, 25]","[2, 2, 2, 2, 2]",True,0.2
-europe,PPC.AT,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[165, 139, 124, 31, 26]","[2, 2, 2, 2, 2]",True,0.2
+europe,PPA.AT,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[142, 131, 111, 78, 24]","[2, 2, 2, 2, 2]",False,1.0
+europe,PPC.AT,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[164, 138, 123, 30, 25]","[2, 2, 2, 2, 2]",False,1.0
 europe,PPET.L,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[122, 116, 111, 99, 36]","[2, 2, 2, 2, 2]",True,0.2
 europe,PPH.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[77, 72, 70, 26, 10]","[2, 2, 2, 2, 2]",True,0.2
 europe,PRN.L,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'inverted_hammer', 'engulfing', 'engulfing']","[38, 29, 27, 26, 12]","[2, 4, 2, 2, 2]",True,0.2
-europe,PRODEA.AT,1w,"['hammer', 'engulfing', 'RSI_OVERSOLD', 'hammer', 'engulfing']","[101, 76, 25, 21, 1]","[2, 2, 4, 4, 2]",True,0.2
+europe,PRODEA.AT,1w,"['RSI_OVERSOLD', 'hammer', 'engulfing', 'RSI_OVERSOLD', 'hammer']","[109, 100, 75, 24, 20]","[2, 2, 2, 4, 4]",False,1.0
 europe,PROT.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[139, 91, 47, 39, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,PROX.BR,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[111, 101, 97, 95, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,PRU.L,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[67, 47, 36, 31, 2]","[2, 2, 2, 2, 2]",True,0.2
@@ -8062,13 +8062,13 @@ europe,PUB.PA,1w,"['RSI_OVERSOLD', 'engulfing', 'inverted_hammer, RSI_OVERSOLD',
 europe,PUBLI.ST,1w,['engulfing'],[2],[2],True,0.2
 europe,PUIG.MC,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[99, 63, 58, 2]","[2, 2, 2, 2]",True,0.2
 europe,PUM.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[92, 91, 69, 64, 41]","[2, 4, 2, 2, 2]",True,0.2
-europe,PUUILO.HE,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[87, 80, 60, 37, 9]","[2, 2, 2, 2, 2]",True,0.2
+europe,PUUILO.HE,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[86, 79, 59, 36, 8]","[2, 2, 2, 2, 2]",False,1.0
 europe,QIA.DE,1w,"['hammer', 'engulfing', 'inverted_hammer', 'engulfing', 'RSI_OVERSOLD']","[51, 46, 37, 34, 32]","[2, 2, 2, 2, 2]",True,0.2
 europe,QLT.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[69, 65, 50, 18, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,QNBFK.IS,1w,"['engulfing', 'inverted_hammer', 'hammer', 'engulfing', 'hammer']","[44, 32, 30, 22, 3]","[2, 2, 2, 2, 2]",False,1.0
 europe,QNBTR.IS,1w,"['engulfing', 'hammer', 'engulfing', 'hammer', 'RSI_OVERSOLD']","[104, 101, 93, 87, 11]","[2, 2, 2, 2, 2]",False,1.0
 europe,QQ.L,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[53, 36, 29, 23, 12]","[2, 2, 2, 2, 2]",True,0.2
-europe,QTCOM.HE,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[58, 47, 42, 34, 33]","[2, 2, 4, 2, 2]",True,0.2
+europe,QTCOM.HE,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'hammer', 'engulfing', 'RSI_OVERSOLD']","[57, 46, 41, 33, 32]","[2, 2, 4, 2, 2]",False,1.0
 europe,R3NK.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[109, 97, 87, 36, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,RAA.DE,1w,"['piercing_line', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[46, 44, 37, 15, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,RACE.MI,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[121, 105, 89, 29, 2]","[2, 2, 2, 2, 2]",True,0.2
@@ -8133,7 +8133,7 @@ europe,SAGA.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfin
 europe,SAHOL.IS,1w,"['hammer', 'hammer', 'engulfing', 'piercing_line', 'engulfing']","[82, 79, 75, 38, 25]","[2, 2, 2, 2, 2]",False,1.0
 europe,SAIN.L,1w,"['engulfing', 'hammer', 'engulfing', 'hammer', 'engulfing']","[68, 66, 44, 10, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,SALM.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[79, 68, 51, 45, 11]","[2, 2, 2, 2, 2]",True,0.2
-europe,SAMPO.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[34, 30, 23, 18, 8]","[2, 2, 2, 2, 2]",True,0.2
+europe,SAMPO.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[33, 29, 22, 17, 7]","[2, 2, 2, 2, 2]",False,1.0
 europe,SAN.MC,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[149, 105, 90, 47, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,SAN.PA,1w,"['engulfing', 'engulfing', 'piercing_line', 'hammer', 'engulfing']","[85, 62, 60, 46, 27]","[2, 2, 2, 2, 2]",True,0.2
 europe,SAND.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[109, 105, 99, 39, 29]","[2, 2, 2, 2, 2]",True,0.2
@@ -8141,7 +8141,7 @@ europe,SAP.DE,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'hamme
 europe,SASA.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[233, 122, 104, 95, 86]","[2, 2, 2, 2, 2]",False,1.0
 europe,SAX.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[98, 66, 56, 38, 36]","[2, 4, 4, 2, 2]",True,0.2
 europe,SBB-D.ST,1w,"['RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[177, 160, 143, 60, 12]","[2, 2, 2, 2, 2]",True,0.2
-europe,SBLK.AT,1w,,,,True,0.2
+europe,SBLK.AT,1w,,,,False,1.0
 europe,SBMO.AS,1w,"['engulfing', 'piercing_line', 'hammer', 'hammer', 'engulfing']","[43, 39, 25, 23, 22]","[2, 2, 2, 2, 2]",True,0.2
 europe,SBNOR.OL,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[156, 147, 76, 37, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,SBRY.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[184, 169, 155, 73, 52]","[2, 2, 2, 2, 2]",True,0.2
@@ -8164,7 +8164,7 @@ europe,SEIT.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'RS
 europe,SELEC.IS,1w,"['engulfing', 'engulfing', 'hammer', 'hammer', 'hammer']","[346, 267, 92, 54, 6]","[2, 2, 2, 2, 2]",False,1.0
 europe,SEM.LS,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[47, 39, 37, 29, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,SENS.SW,1w,"['engulfing', 'piercing_line', 'hammer', 'engulfing', 'engulfing']","[39, 37, 32, 31, 15]","[2, 2, 2, 2, 2]",True,0.2
-europe,SENSO.HE,1w,,,,True,0.2
+europe,SENSO.HE,1w,,,,False,1.0
 europe,SEQI.L,1w,"['inverted_hammer', 'engulfing', 'hammer', 'hammer', 'engulfing']","[99, 68, 58, 16, 5]","[2, 2, 2, 2, 2]",True,0.2
 europe,SER.L,1w,"['engulfing', 'hammer', 'engulfing', 'inverted_hammer', 'engulfing']","[117, 108, 78, 38, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,SESG.PA,1w,"['piercing_line', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[89, 71, 63, 45, 37]","[2, 2, 2, 2, 2]",True,0.2
@@ -8244,7 +8244,7 @@ europe,SSIT.L,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'engu
 europe,SSPG.L,1w,"['RSI_OVERSOLD', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[129, 128, 105, 97, 77]","[2, 2, 2, 2, 2]",True,0.2
 europe,STAN.L,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[122, 97, 52, 47, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,STB.OL,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[163, 158, 138, 47, 44]","[2, 2, 2, 2, 2]",True,0.2
-europe,STERV.HE,1w,"['engulfing', 'inverted_hammer', 'piercing_line', 'engulfing', 'engulfing']","[44, 39, 37, 16, 12]","[2, 2, 2, 2, 2]",True,0.2
+europe,STERV.HE,1w,"['engulfing', 'inverted_hammer', 'piercing_line', 'engulfing', 'engulfing']","[43, 38, 36, 15, 11]","[2, 2, 2, 2, 2]",False,1.0
 europe,STF.PA,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'engulfing']","[123, 87, 37, 27, 6]","[2, 2, 2, 2, 2]",True,0.2
 europe,STG.CO,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[34, 32, 15, 9, 4]","[2, 2, 2, 2, 2]",True,0.2
 europe,STJ.L,1w,"['engulfing', 'engulfing', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[51, 45, 37, 36, 31]","[2, 2, 2, 2, 2]",True,0.2
@@ -8283,7 +8283,7 @@ europe,TEF.MC,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'pierc
 europe,TEG.DE,1w,"['hammer', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[82, 45, 9, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,TEL.OL,1w,"['inverted_hammer', 'engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing']","[51, 26, 17, 9, 8]","[2, 2, 2, 2, 2]",True,0.2
 europe,TEL.RO,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[128, 86, 83, 41, 28]","[2, 2, 2, 2, 2]",False,1.0
-europe,TEL1L.VS,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'hammer']","[248, 175, 136, 61, 40]","[2, 2, 2, 2, 2]",True,0.2
+europe,TEL1L.VS,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'hammer']","[247, 174, 135, 60, 39]","[2, 2, 2, 2, 2]",False,1.0
 europe,TEL2-B.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 94, 82, 73, 47]","[2, 2, 2, 2, 2]",True,0.2
 europe,TELIA.ST,1w,"['engulfing', 'hammer', 'inverted_hammer', 'engulfing', 'hammer']","[73, 63, 62, 37, 22]","[2, 2, 2, 2, 2]",True,0.2
 europe,TEM.L,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[105, 99, 90, 26, 15]","[2, 2, 2, 2, 2]",True,0.2
@@ -8300,7 +8300,7 @@ europe,THG.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_
 europe,THRL.L,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[130, 122, 87, 18, 12]","[2, 2, 2, 2, 2]",True,0.2
 europe,THULE.ST,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[79, 73, 48, 37, 36]","[2, 2, 2, 4, 2]",True,0.2
 europe,THYAO.IS,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[75, 39, 38, 36, 25]","[2, 2, 2, 2, 2]",False,1.0
-europe,TIETO.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[60, 55, 46, 32, 20]","[2, 2, 2, 2, 2]",True,0.2
+europe,TIETO.HE,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[59, 54, 45, 31, 19]","[2, 2, 2, 2, 2]",False,1.0
 europe,TIT.MI,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[97, 77, 70, 44, 9]","[2, 2, 2, 2, 2]",True,0.2
 europe,TITC.BR,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[126, 76, 62, 31, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,TKA.DE,1w,"['hammer', 'piercing_line', 'engulfing', 'inverted_hammer', 'engulfing']","[117, 87, 44, 37, 29]","[2, 2, 2, 2, 2]",True,0.2
@@ -8315,7 +8315,7 @@ europe,TNIE.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfi
 europe,TOASO.IS,1w,"['inverted_hammer', 'piercing_line', 'inverted_hammer', 'engulfing', 'hammer']","[86, 64, 39, 30, 13]","[2, 2, 2, 2, 2]",False,1.0
 europe,TOM.OL,1w,"['hammer', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[41, 33, 21, 8, 5]","[2, 2, 2, 2, 2]",True,0.2
 europe,TPE.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'inverted_hammer']","[87, 81, 35, 6, 3]","[2, 2, 2, 2, 2]",True,0.2
-europe,TPEIR.AT,1w,"['hammer', 'piercing_line', 'engulfing', 'engulfing', 'engulfing']","[223, 194, 145, 96, 20]","[2, 2, 2, 2, 2]",True,0.2
+europe,TPEIR.AT,1w,"['hammer', 'piercing_line', 'engulfing', 'engulfing', 'engulfing']","[222, 193, 144, 95, 19]","[2, 2, 2, 2, 2]",False,1.0
 europe,TPK.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[91, 85, 70, 63, 29]","[4, 2, 2, 2, 2]",True,0.2
 europe,TPRO.MI,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[186, 113, 112, 109, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,TRALT.IS,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[95, 63, 52, 50, 12]","[2, 2, 2, 2, 2]",False,1.0
@@ -8339,7 +8339,7 @@ europe,TURSG.IS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OV
 europe,TW.L,1w,"['RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD']","[88, 54, 36, 32, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,TWEKA.AS,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 92, 83, 44, 39]","[2, 2, 2, 2, 2]",True,0.2
 europe,TXGNE.SW,1w,"['RSI_OVERSOLD', 'hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing']","[44, 42, 38, 26, 23]","[2, 2, 2, 2, 2]",True,0.2
-europe,TYRES.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[43, 38, 37, 23, 11]","[2, 2, 2, 2, 2]",True,0.2
+europe,TYRES.HE,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'engulfing', 'engulfing']","[42, 37, 36, 22, 10]","[2, 2, 2, 2, 2]",False,1.0
 europe,UBSG.SW,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[87, 79, 32, 27, 23]","[5, 2, 2, 2, 2]",True,0.2
 europe,UCB.BR,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[100, 87, 85, 55, 37]","[2, 2, 2, 2, 2]",True,0.2
 europe,UCG.MI,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[151, 143, 132, 105, 47]","[2, 2, 2, 2, 2]",True,0.2
@@ -8353,7 +8353,7 @@ europe,UN0.DE,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'en
 europe,UNA.AS,1w,"['hammer', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[48, 27, 16, 5, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,UNI.MC,1w,"['engulfing', 'engulfing', 'engulfing', 'inverted_hammer', 'engulfing']","[164, 138, 112, 39, 26]","[2, 2, 2, 2, 2]",True,0.2
 europe,UNI.MI,1w,"['engulfing', 'piercing_line', 'engulfing', 'engulfing', 'engulfing']","[162, 39, 29, 26, 8]","[2, 2, 2, 2, 2]",True,0.2
-europe,UPM.HE,1w,"['hammer', 'engulfing', 'piercing_line', 'hammer', 'engulfing']","[46, 44, 37, 23, 21]","[2, 2, 2, 2, 2]",True,0.2
+europe,UPM.HE,1w,"['hammer', 'engulfing', 'piercing_line', 'hammer', 'engulfing']","[45, 43, 36, 22, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,UPR.IR,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[134, 117, 78, 67, 34]","[2, 2, 2, 2, 2]",True,0.2
 europe,URW.PA,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[61, 52, 29, 26, 16]","[2, 2, 2, 2, 2]",True,0.2
 europe,USA.L,1w,"['hammer', 'inverted_hammer', 'engulfing', 'engulfing', 'piercing_line']","[197, 132, 62, 44, 39]","[2, 2, 2, 2, 2]",True,0.2
@@ -8361,9 +8361,9 @@ europe,UTDI.DE,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing'
 europe,UTG.L,1w,"['piercing_line', 'RSI_OVERSOLD', 'engulfing', 'inverted_hammer', 'RSI_OVERSOLD']","[59, 41, 29, 12, 9]","[2, 4, 2, 2, 2]",True,0.2
 europe,UU.L,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[89, 54, 32, 27, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,VACN.SW,1w,"['engulfing', 'inverted_hammer', 'engulfing', 'hammer', 'hammer']","[85, 37, 26, 14, 12]","[2, 2, 2, 2, 2]",True,0.2
-europe,VAIAS.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[147, 124, 121, 103, 102]","[2, 2, 2, 2, 2]",True,0.2
+europe,VAIAS.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[146, 123, 120, 102, 101]","[2, 2, 2, 2, 2]",False,1.0
 europe,VAKBN.IS,1w,"['hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[372, 337, 323, 132, 108]","[2, 2, 2, 2, 2]",False,1.0
-europe,VALMT.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[99, 92, 29, 21, 6]","[2, 2, 2, 2, 2]",True,0.2
+europe,VALMT.HE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[98, 91, 28, 20, 5]","[2, 2, 2, 2, 2]",False,1.0
 europe,VAR.OL,1w,"['engulfing', 'engulfing', 'hammer', 'engulfing', 'engulfing']","[145, 129, 94, 59, 42]","[2, 2, 2, 2, 2]",True,0.2
 europe,VBK.DE,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[62, 57, 47, 41, 2]","[2, 2, 2, 2, 2]",True,0.2
 europe,VCT.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[114, 92, 59, 54, 23]","[2, 2, 2, 2, 2]",True,0.2
@@ -8415,7 +8415,7 @@ europe,WKP.L,1w,"['RSI_OVERSOLD', 'piercing_line', 'RSI_OVERSOLD', 'engulfing', 
 europe,WLN.PA,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[35, 34, 29, 15, 5]","[2, 2, 2, 2, 2]",True,0.2
 europe,WOSG.L,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[105, 85, 66, 31, 21]","[2, 2, 2, 2, 2]",True,0.2
 europe,WPP.L,1w,"['RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'RSI_OVERSOLD']","[77, 75, 74, 58, 53]","[2, 2, 4, 2, 2]",True,0.2
-europe,WRT1V.HE,1w,"['engulfing', 'hammer', 'inverted_hammer', 'hammer', 'RSI_OVERSOLD']","[61, 51, 30, 14, 3]","[2, 2, 2, 2, 4]",True,0.2
+europe,WRT1V.HE,1w,"['engulfing', 'hammer', 'inverted_hammer', 'hammer', 'RSI_OVERSOLD']","[60, 50, 29, 13, 2]","[2, 2, 2, 2, 4]",False,1.0
 europe,WTB.L,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'hammer', 'inverted_hammer']","[88, 87, 76, 55, 44]","[2, 2, 2, 2, 2]",True,0.2
 europe,WUW.DE,1w,"['inverted_hammer', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[143, 138, 136, 97, 29]","[2, 2, 2, 2, 2]",True,0.2
 europe,WWH.L,1w,"['engulfing', 'engulfing', 'hammer', 'piercing_line', 'hammer']","[36, 34, 32, 12, 9]","[2, 2, 2, 2, 2]",True,0.2
@@ -9290,7 +9290,7 @@ europe,NKT.CO,1M,"['hammer', 'hammer', 'engulfing', 'engulfing', 'engulfing']","
 europe,NN.AS,1M,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[145, 134, 101, 50, 6]","[2, 2, 2, 2, 2]",False,1.0
 europe,NOBA.ST,1M,,,,False,1.0
 europe,NOD.OL,1M,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[140, 105, 80, 32, 10]","[2, 2, 2, 2, 2]",False,1.0
-europe,NOKIA.HE,1M,"['engulfing', 'hammer', 'hammer', 'engulfing', 'hammer']","[104, 91, 36, 35, 1]","[2, 2, 2, 2, 2]",False,1.0
+europe,NOKIA.HE,1M,"['engulfing', 'engulfing', 'hammer', 'hammer', 'engulfing']","[118, 104, 91, 36, 35]","[2, 2, 2, 2, 2]",False,1.0
 europe,NOLA-B.ST,1M,"['engulfing', 'engulfing', 'engulfing', 'rebound', 'engulfing']","[95, 80, 38, 16, 15]","[2, 2, 2, 2, 2]",False,1.0
 europe,NONG.OL,1M,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[69, 57, 50, 26, 10]","[2, 2, 2, 2, 2]",False,1.0
 europe,NORBT.OL,1M,['engulfing'],[10],[2],False,1.0
@@ -9469,7 +9469,7 @@ europe,SAP.DE,1M,"['engulfing', 'engulfing', 'inverted_hammer', 'inverted_hammer
 europe,SASA.IS,1M,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[250, 143, 103, 99, 79]","[2, 2, 2, 2, 2]",True,0.95
 europe,SAX.DE,1M,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[170, 153, 148, 120, 20]","[2, 2, 2, 2, 2]",False,1.0
 europe,SBB-D.ST,1M,"['hammer', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[55, 54, 43, 33, 3]","[2, 4, 4, 2, 2]",False,1.0
-europe,SBLK.AT,1M,['engulfing'],[1],[2],False,1.0
+europe,SBLK.AT,1M,,,,False,1.0
 europe,SBMO.AS,1M,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'rebound']","[182, 165, 57, 45, 5]","[2, 2, 2, 2, 2]",False,1.0
 europe,SBNOR.OL,1M,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'hammer']","[57, 42, 26, 24, 6]","[2, 2, 2, 2, 2]",False,1.0
 europe,SBRY.L,1M,"['inverted_hammer', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[97, 78, 24, 20, 2]","[2, 2, 2, 2, 2]",False,1.0
@@ -11039,12 +11039,12 @@ currencies,CADJPY=X,1w,"['hammer', 'hammer', 'engulfing', 'engulfing', 'engulfin
 currencies,CHFJPY=X,1w,"['engulfing', 'hammer', 'hammer', 'engulfing', 'engulfing']","[35, 26, 18, 6, 2]","[2, 2, 2, 2, 2]",True,0.2
 currencies,CHFPLN=X,1w,"['piercing_line', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[56, 50, 33, 16, 12]","[2, 2, 2, 2, 2]",True,0.2
 currencies,EURAUD=X,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[13, 11, 8, 6, 5]","[2, 2, 2, 2, 2]",True,0.2
-currencies,EURCAD=X,1w,"['engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing', 'RSI_OVERSOLD']","[131, 57, 6, 5, 1]","[2, 2, 4, 2, 2]",True,0.2
-currencies,EURCHF=X,1w,"['engulfing', 'engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing']","[104, 79, 61, 40, 4]","[2, 2, 2, 2, 2]",True,0.2
+currencies,EURCAD=X,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'engulfing']","[155, 130, 56, 5, 4]","[2, 2, 2, 4, 2]",False,1.0
+currencies,EURCHF=X,1w,"['engulfing', 'engulfing', 'hammer', 'RSI_OVERSOLD', 'engulfing']","[103, 78, 60, 39, 3]","[2, 2, 2, 2, 2]",False,1.0
 currencies,EURCZK=X,1w,"['engulfing', 'engulfing', 'engulfing', 'hammer', 'engulfing']","[48, 25, 22, 20, 4]","[2, 2, 2, 2, 2]",True,0.2
 currencies,EURGBP=X,1w,"['engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD']","[46, 44, 25, 7, 1]","[2, 2, 2, 2, 2]",True,0.2
 currencies,EURHUF=X,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[41, 34, 30, 27, 7]","[2, 2, 2, 2, 2]",True,0.2
-currencies,EURJPY=X,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'RSI_OVERSOLD']","[129, 116, 95, 35, 1]","[2, 2, 2, 2, 2]",True,0.2
+currencies,EURJPY=X,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[139, 128, 115, 94, 34]","[2, 2, 2, 2, 2]",False,1.0
 currencies,EURNOK=X,1w,"['RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing', 'hammer', 'RSI_OVERSOLD']","[38, 29, 27, 13, 7]","[2, 2, 2, 2, 2]",True,0.2
 currencies,EURNZD=X,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[93, 78, 57, 25, 6]","[2, 2, 2, 2, 2]",True,0.2
 currencies,EURPLN=X,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing']","[123, 95, 88, 42, 17]","[2, 2, 2, 2, 2]",True,0.2
@@ -11064,7 +11064,7 @@ currencies,USDMXN=X,1w,"['engulfing', 'RSI_OVERSOLD', 'RSI_OVERSOLD', 'engulfing
 currencies,USDNOK=X,1w,"['engulfing', 'inverted_hammer', 'RSI_OVERSOLD', 'engulfing', 'engulfing']","[103, 94, 78, 66, 27]","[2, 2, 2, 2, 2]",True,0.2
 currencies,USDPLN=X,1w,"['engulfing', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[42, 30, 25, 22, 17]","[2, 2, 2, 2, 2]",True,0.2
 currencies,USDSEK=X,1w,"['RSI_OVERSOLD', 'engulfing', 'engulfing', 'engulfing', 'engulfing']","[45, 42, 31, 27, 25]","[2, 2, 2, 2, 2]",True,0.2
-currencies,USDSGD=X,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'hammer']","[68, 55, 30, 25, 18]","[2, 2, 2, 2, 2]",True,0.2
+currencies,USDSGD=X,1w,"['engulfing', 'engulfing', 'engulfing', 'piercing_line', 'hammer']","[67, 54, 29, 24, 17]","[2, 2, 2, 2, 2]",False,1.0
 currencies,USDTRY=X,1w,"['engulfing', 'hammer', 'engulfing', 'engulfing', 'engulfing']","[141, 136, 132, 116, 91]","[2, 2, 2, 2, 2]",True,0.2
 currencies,USDZAR=X,1w,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'piercing_line', 'engulfing']","[63, 47, 42, 25, 13]","[2, 2, 2, 2, 2]",True,0.2
 currencies,AUDJPY=X,1M,"['engulfing', 'RSI_OVERSOLD', 'engulfing', 'engulfing', 'hammer']","[84, 81, 73, 39, 28]","[2, 2, 2, 2, 2]",False,1.0
