@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,sps,bps
-2024-11-28,243.0,244.5,239.5,239.5,1131.0,[],[],[],0,,0,,0.0,23.615958,64.110995
 2024-11-29,235.0,241.0,233.0,233.0,4281.0,['inverted_hammer'],['inverted_hammer'],[],2,score 5: RSI(2) < 15 · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,0.0,23.615958,64.110995
 2024-12-02,233.0,238.5,233.0,237.5,2320.0,['engulfing'],['engulfing'],[],2,score 2: volume ≤ 1× (no panic) · no red arrow in 3 bars | not ★5: below EMA200,0,,0.0,23.615958,64.110995
 2024-12-03,240.0,241.0,236.0,238.5,2177.0,[],[],[],0,,0,,0.0,23.615958,64.110995
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-26,285.0,285.0,273.0,276.0,3158.0,[],[],[],0,,0,,0.0,30.992004,79.333619
 2026-11-27,292.0,308.0,292.0,297.5,22659.0,[],[],[],0,,0,,0.0,30.992004,79.333619
 2026-11-30,297.0,297.0,287.0,292.5,8974.0,[],[],[],0,,0,,0.0,30.992004,79.333619
+2026-12-01,295.0,304.0,292.5,299.0,7775.0,[],[],[],0,,0,,0.0,30.992004,79.333619

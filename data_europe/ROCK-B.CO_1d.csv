@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm
-2024-11-26,282.93172197180184,285.6099303384299,276.2362448401774,278.5318603515625,296740.0,[],[],[],0,,0,,4.3
 2024-11-27,277.3840716173733,278.723161297533,242.37628294767032,250.79347229003903,1501780.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 13: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: below EMA200,0,,4.3
 2024-11-28,255.00204783644946,260.7410285265873,251.94124645905652,257.1063232421875,855470.0,[],[],[],0,,0,,4.3
 2024-11-29,255.19331877473675,255.38462979888632,244.2892617673839,246.20225524902344,871090.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 11: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: below EMA200,0,,4.3
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-25,214.1999969482422,218.8000030517578,175.0,178.0,2102645.0,[],[],[],0,,0,,4.15
 2026-11-26,179.89999389648438,182.0,172.5,175.10000610351562,1507088.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200 · not ★5: last report missed,0,,4.15
 2026-11-27,173.60000610351562,178.10000610351562,172.60000610351562,174.10000610351562,890244.0,[],[],[],0,,0,,4.15
-2026-11-30,170.8000030517578,173.8000030517578,168.8000030517578,170.39999389648438,996005.0,[],[],[],0,,0,,4.15
+2026-11-30,170.8000030517578,173.8000030517578,168.8000030517578,170.39999389648438,1014929.0,[],[],[],0,,0,,4.15
+2026-12-01,171.39999389648438,172.89999389648438,169.1999969482422,171.60000610351562,670564.0,[],[],[],0,,0,,4.15

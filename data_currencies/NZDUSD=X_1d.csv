@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why
-2024-12-24,0.5646113157272339,0.5654001235961914,0.5635104179382324,0.5646591186523438,0.0,[],[],[],0,,0,
 2024-12-25,0.5648000836372375,0.5887801051139832,0.564300000667572,0.5648000836372375,0.0,[],[],[],0,,0,
 2024-12-26,0.5651697516441345,0.5662001371383667,0.5622715950012207,0.5650898814201355,0.0,[],[],[],0,,0,
 2024-12-27,0.5626005530357361,0.5645000338554382,0.5614697337150574,0.5625594258308411,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,"score 7: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200",0,
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-25,0.5477021336555481,0.5484500527381897,0.5449977517127991,0.5477411150932312,0.0,[],[],[],0,,0,
 2026-11-26,0.5485403537750244,0.5492181777954102,0.5471100211143494,0.5485523343086243,0.0,[],[],[],0,,0,
 2026-11-27,0.54712975025177,0.5504910349845886,0.5458813309669495,0.5470728874206543,0.0,[],[],[],0,,0,
-2026-11-30,0.5463585257530212,0.5469861030578613,0.5413305759429932,0.5428881645202637,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 7: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,
+2026-11-30,0.5462391376495361,0.5462719798088074,0.5412514805793762,0.5462182760238647,0.0,['hammer'],['hammer'],[],2,score 5: drop 20 bars ≥ 3 ATR · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,
+2026-12-01,0.5428292155265808,0.5450185537338257,0.5420935750007629,0.5420935750007629,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 8: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · pattern + RSI oversold · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,
