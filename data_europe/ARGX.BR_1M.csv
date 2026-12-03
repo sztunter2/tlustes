@@ -148,4 +148,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,885.4000244140625,925.0,826.0,846.7999877929688,1515177.0,[],[],[],0,,0,
 2026-10-01,846.5999755859375,862.4000244140625,682.0,807.2000122070312,2331302.0,[],[],[],0,,0,
 2026-11-01,800.2000122070312,924.2000122070312,776.5999755859375,897.5999755859375,2005335.0,['engulfing'],['engulfing'],[],2,"score 4: ADX ≥ 20, +DI > −DI · EPS growing y/y · no red arrow in 3 bars · last report beat",0,
-2026-12-01,906.4000244140624,918.7999877929688,902.2000122070312,918.0,97334.0,[],[],[],0,,0,
+2026-12-01,906.4000244140624,1100.5,902.2000122070312,1094.5,578607.0,[],[],['RSI_OVERBOUGHT'],0,,4,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat
