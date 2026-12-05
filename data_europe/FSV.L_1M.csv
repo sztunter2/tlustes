@@ -384,4 +384,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,474.5,475.0,452.0,472.0,10476358.0,[],[],[],0,,0,,10.33,49.325892,451.829468
 2026-10-01,464.0,479.0,454.5,463.5,14917504.0,[],[],[],0,,0,,10.33,49.325892,451.829468
 2026-11-01,464.0,481.5,456.5,472.0,8047725.0,[],[],[],0,,0,,10.33,49.325892,451.829468
-2026-12-01,473.0,481.0,467.5,476.5,1497367.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 5: rise 20 bars ≥ 3 ATR · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,3.49,49.325892,451.829468
+2026-12-01,473.0,481.0,467.5,480.0,1906467.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 6: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,3.49,49.325892,451.829468

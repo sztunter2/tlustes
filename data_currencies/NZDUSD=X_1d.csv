@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why
-2024-12-27,0.5626005530357361,0.5645000338554382,0.5614697337150574,0.5625594258308411,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,"score 7: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200",0,
 2024-12-30,0.5638886094093323,0.5664984583854675,0.5629901885986328,0.5639394521713257,0.0,[],[],[],0,,0,
 2024-12-31,0.5639998912811279,0.5647006034851074,0.5592904090881348,0.5639712810516357,0.0,[],[],[],0,,0,
 2025-01-02,0.5598414540290833,0.5624898076057434,0.5591996908187866,0.5598414540290833,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 7: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-30,0.5462391376495361,0.5462719798088074,0.5412514805793762,0.5462182760238647,0.0,['hammer'],['hammer'],[],2,score 5: drop 20 bars ≥ 3 ATR · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,
 2026-12-01,0.542932391166687,0.5449621081352234,0.5420083403587341,0.5428410172462463,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 8: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · pattern + RSI oversold · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,
 2026-12-02,0.5415973663330078,0.5436820983886719,0.5415827631950378,0.5414976477622986,0.0,[],[],[],0,,0,
-2026-12-03,0.5428881645202637,0.5432125926017761,0.5391998291015625,0.5392870306968689,0.0,[],[],[],0,,0,
+2026-12-03,0.5430119633674622,0.5431299805641174,0.5391213297843933,0.5430915951728821,0.0,[],[],[],0,,0,
+2026-12-04,0.5389499068260193,0.5398314595222473,0.536241888999939,0.5389295816421509,0.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 6: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,

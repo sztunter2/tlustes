@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why
-2025-07-22,0.020746000111103,0.0239419993013143,0.0206850003451108,0.0238000005483627,57021902.0,[],[],[],0,,0,
-2025-07-23,0.0238000005483627,0.027666000649333,0.0222939997911453,0.0229039993137121,93855373.0,[],[],[],0,,0,
 2025-07-24,0.0229049995541572,0.0248269997537136,0.0215169992297887,0.0229780003428459,28549327.0,[],[],[],0,,0,
 2025-07-25,0.0229780003428459,0.0230100005865097,0.0220320001244545,0.0224280003458261,16034291.0,[],[],[],0,,0,
 2025-07-26,0.0224249996244907,0.0258089993149042,0.0222980007529258,0.0251320004463195,33850994.0,['engulfing'],['engulfing'],['RSI_OVERBOUGHT'],2,"score 3: volume ≥ 1.2× · ADX ≥ 20, +DI > −DI · trend score 3 | not ★5: low liquidity",2,score 5: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · volume ≥ 1.2× · RSI(14) ≥ 65 | not ★5: low liquidity · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200
@@ -498,4 +496,6 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-30,0.0049749999307096,0.0049789999611675,0.004842999856919,0.0049430001527071,2961267.0,['hammer'],['hammer'],[],2,score 5: RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: below EMA200,0,
 2026-12-01,0.0049430001527071,0.0049829999916255,0.0048659997992217,0.0048679998144507,2718675.0,[],[],[],0,,0,
 2026-12-02,0.0048679998144507,0.0048980000428855,0.0047940001823008,0.0047980002127587,1961535.0,[],[],[],0,,0,
-2026-12-03,0.0047981422394514,0.0048146811313927,0.0043602166697382,0.0044760000891983,5184596.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 9: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: below EMA200,0,
+2026-12-03,0.0047980002127587,0.0048179998993873,0.0043500000610947,0.0044329999946057,5217011.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 9: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: below EMA200,0,
+2026-12-04,0.0044329999946057,0.0044649997726082,0.0033869999460875,0.0037249999586492,7298521.0,['rebound'],['rebound'],[],2,score 11: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: below EMA200,0,
+2026-12-05,0.0037248737644404,0.0037248737644404,0.0034939097240567,0.0035939998924732,9804544.0,[],[],[],0,,0,

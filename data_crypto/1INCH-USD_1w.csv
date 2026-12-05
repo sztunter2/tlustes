@@ -309,4 +309,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-15,0.0767059996724128,0.0801260024309158,0.0639770030975341,0.0681070014834404,51585827.0,[],[],[],0,,0,
 2026-11-22,0.0681070014834404,0.0687469989061355,0.0574520006775856,0.0606350004673004,37580667.0,[],[],[],0,,0,
 2026-11-29,0.0606350004673004,0.0636520013213157,0.0535609982907772,0.0545569993555545,46251868.0,[],[],[],0,,0,
-2026-12-06,0.0545569993555545,0.0575690008699893,0.0501309446990489,0.0537099987268447,26883185.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 8: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,
+2026-12-06,0.0545569993555545,0.0575690008699893,0.0425698459148407,0.0430000014603138,49362642.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 7: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,

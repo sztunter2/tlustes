@@ -285,4 +285,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-15,0.0,0.0,0.0,0.0,13189272.0,[],[],[],0,,0,
 2026-11-22,0.0,0.0,0.0,0.0,10183413.0,[],[],[],0,,0,
 2026-11-29,0.0,0.0,0.0,0.0,9558076.0,[],[],[],0,,0,
-2026-12-06,0.0,2.5141555504148977e-10,0.0,2.428826029188258e-10,7272985.0,[],[],[],0,,0,
+2026-12-06,0.0,2.0657806021340264e-10,0.0,1.9125237504802328e-10,14330032.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 6: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: low liquidity · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200

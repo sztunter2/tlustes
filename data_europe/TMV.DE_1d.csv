@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,sps,bps
-2024-12-12,11.140000343322754,11.220000267028809,10.94499969482422,11.140000343322754,590430.0,[],[],[],0,,0,,0.97,3.622889,0.502917
 2024-12-13,10.890000343322754,11.029999732971191,10.074999809265137,10.079999923706056,2141053.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 13: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: below EMA200,0,,0.97,3.622889,0.502917
 2024-12-16,10.255000114440918,10.345000267028809,10.154999732971191,10.170000076293944,756914.0,[],[],[],0,,0,,0.97,3.622889,0.502917
 2024-12-17,10.109999656677246,10.140000343322754,10.0,10.140000343322754,672933.0,['hammer'],['hammer'],[],2,score 8: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,0.97,3.622889,0.502917
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-01,4.320000171661377,4.323999881744385,4.205999851226807,4.283999919891357,1348132.0,['hammer'],['hammer'],[],2,score 8: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · volume ≥ 1.2× · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,1.07,4.716582,1.366492
 2026-12-02,4.28000020980835,4.331999778747559,4.21999979019165,4.239999771118164,878719.0,[],[],[],0,,0,,1.07,4.716582,1.366492
 2026-12-03,4.25,4.265999794006348,4.205999851226807,4.223999977111816,589937.0,[],[],[],0,,0,,1.07,4.716582,1.366492
+2026-12-04,4.239999771118164,4.308000087738037,4.208000183105469,4.289999961853027,782449.0,[],[],[],0,,0,,1.07,4.716582,1.366492

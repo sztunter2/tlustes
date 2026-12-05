@@ -269,4 +269,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,952.0,995.0,872.0,941.0,121796.0,[],[],[],0,,0,,1.42,1601.6187,448.697684
 2026-10-01,935.0,1076.0,910.0,1050.0,122781.0,['engulfing'],['engulfing'],[],2,"score 4: ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 · last report beat",0,,1.42,1601.6187,448.697684
 2026-11-01,1072.0,1130.0,1012.0,1058.0,97510.0,[],[],[],0,,0,,1.42,1601.6187,448.697684
-2026-12-01,1052.0,1098.0,1028.0,1080.0,13242.0,['engulfing'],['engulfing'],[],2,"score 4: ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 · last report beat",0,,1.42,1601.6187,448.697684
+2026-12-01,1052.0,1124.0,1028.0,1100.0,27825.0,['engulfing'],['engulfing'],[],2,"score 6: volume ≥ 1.2× · volume ≥ 1.5× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 · last report beat",0,,1.42,1601.6187,448.697684
