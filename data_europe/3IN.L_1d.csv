@@ -286,7 +286,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-01-30,372.0,374.5,369.5,373.0,912059.0,[],[],[],0,,0,,13.05,36.643539,407.871199
 2026-02-02,362.0,362.0,343.4389953613281,357.5,2837926.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 9: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · trend score 3 · RSI(14) ≤ 35,0,,13.05,36.643539,407.871199
 2026-02-03,353.0,359.5,347.5,348.0,2982663.0,[],[],[],0,,0,,13.05,36.643539,407.871199
-2026-02-04,348.0,349.0,335.2760009765625,342.0,2467102.0,['rebound'],['rebound'],[],2,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,13.05,36.643539,407.871199
+2026-02-04,348.0,349.0,335.2760009765625,342.0,2467102.0,['rebound'],['rebound'],[],3,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,13.05,36.643539,407.871199
 2026-02-05,341.0,347.0,340.0,346.5,5307974.0,[],[],[],0,,0,,13.05,36.643539,407.871199
 2026-02-06,347.5,350.5,345.5,346.5,1135498.0,[],[],[],0,,0,,13.05,36.643539,407.871199
 2026-02-09,349.0,349.0,341.7539978027344,342.5,1326189.0,[],[],[],0,,0,,13.05,36.643539,407.871199

@@ -25,10 +25,10 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2017-10-22,120.0,121.0,117.0,117.5,282250.0,[],[],[],0,,0,,-3.87,
 2017-10-29,118.0,122.0,117.5,118.5,361480.0,[],[],[],0,,0,,-3.87,
 2017-11-05,118.5,119.0,96.5,96.5,1251249.0,[],[],[],0,,0,,-3.87,
-2017-11-12,97.0,102.0,89.0,92.0,1417548.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],4,score 12: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,-4.06,
+2017-11-12,97.0,102.0,89.0,92.0,1417548.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 12: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,-4.06,
 2017-11-19,93.0,94.5,88.5,92.0,574551.0,[],[],[],0,,0,,-4.06,
 2017-11-26,92.0,93.0,89.5,91.0,246956.0,[],[],[],0,,0,,-4.06,
-2017-12-03,91.5,91.5,83.5,89.0,708197.0,['hammer'],['hammer'],[],4,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: no RSI oversold / engulfing · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,-4.06,
+2017-12-03,91.5,91.5,83.5,89.0,708197.0,['hammer'],['hammer'],[],2,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: no RSI oversold / engulfing · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,-4.06,
 2017-12-10,89.5,90.5,82.0,87.5,553983.0,[],[],[],0,,0,,-4.06,
 2017-12-17,87.5,88.0,83.5,84.0,257861.0,[],[],[],0,,0,,-4.06,
 2017-12-24,84.0,87.0,78.5,87.0,1071266.0,[],[],[],0,,0,,-4.06,
@@ -98,7 +98,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2019-03-17,98.0999984741211,103.8000030517578,94.5,101.5999984741211,635994.0,[],[],[],0,,0,,-14.85,
 2019-03-24,101.8000030517578,123.0,100.1999969482422,118.5999984741211,2066137.0,[],[],[],0,,0,,-14.85,
 2019-03-31,117.5999984741211,121.0,112.4000015258789,118.8000030517578,1153059.0,[],[],[],0,,0,,-14.85,
-2019-04-07,119.0,129.6999969482422,118.5999984741211,126.9000015258789,1286616.0,[],[],['RSI_OVERBOUGHT'],0,,4,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-14.85,
+2019-04-07,119.0,129.6999969482422,118.5999984741211,126.9000015258789,1286616.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-14.85,
 2019-04-14,126.9000015258789,129.60000610351562,123.0,124.0,785105.0,[],[],[],0,,0,,-14.85,
 2019-04-21,124.0,124.6999969482422,118.4000015258789,120.8000030517578,511284.0,[],[],[],0,,0,,-14.85,
 2019-04-28,120.6999969482422,138.10000610351562,119.5999984741211,134.3000030517578,1441893.0,['engulfing'],['engulfing'],['RSI_OVERBOUGHT'],2,"score 4: volume ≥ 1.2× · volume ≥ 1.5× · ADX ≥ 20, +DI > −DI · last report beat",2,score 7: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · volume ≥ 1.2× · volume ≥ 1.5× · EPS falling y/y · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-14.85,
@@ -128,7 +128,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2019-10-13,161.10000610351562,162.60000610351562,154.60000610351562,156.5,617917.0,[],[],[],0,,0,,-16.15,
 2019-10-20,156.6999969482422,188.1000061035156,153.3000030517578,180.3000030517578,1023569.0,[],[],[],0,,0,,-16.15,
 2019-10-27,180.3999938964844,185.6999969482422,175.3000030517578,185.0,473290.0,[],[],[],0,,0,,-16.15,
-2019-11-03,185.1999969482422,209.0,183.0,201.0,1006632.0,[],[],['RSI_OVERBOUGHT'],0,,4,score 9: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,-16.15,
+2019-11-03,185.1999969482422,209.0,183.0,201.0,1006632.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 9: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,-16.15,
 2019-11-10,200.3999938964844,229.0,198.8999938964844,227.0,961307.0,[],[],[],0,,0,,-16.15,
 2019-11-17,227.1999969482422,236.6000061035156,212.1999969482422,230.1999969482422,915496.0,[],[],[],0,,0,,-15.95,
 2019-11-24,235.0,248.0,205.8000030517578,214.1999969482422,1653950.0,[],[],"['evening_star', 'engulfing']",0,,2,score 8: rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,-15.95,
@@ -302,7 +302,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2023-02-12,207.8000030517578,216.1999969482422,203.0,211.1999969482422,476808.0,[],[],[],0,,0,,-23.25,
 2023-02-19,212.0,219.3999938964844,208.6000061035156,211.8000030517578,313169.0,[],[],[],0,,0,,-23.25,
 2023-02-26,211.3999938964844,224.8000030517578,210.1999969482422,223.1999969482422,471232.0,[],[],[],0,,0,,-23.25,
-2023-03-05,222.1999969482422,241.0,206.8000030517578,239.8000030517578,1706334.0,[],[],['RSI_OVERBOUGHT'],0,,4,score 10: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-20.71,
+2023-03-05,222.1999969482422,241.0,206.8000030517578,239.8000030517578,1706334.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 10: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-20.71,
 2023-03-12,239.8000030517578,244.8000030517578,226.8000030517578,233.3999938964844,788853.0,[],[],[],0,,0,,-20.71,
 2023-03-19,230.0,234.6000061035156,216.0,227.1999969482422,909288.0,[],[],[],0,,0,,-20.71,15.85154
 2023-03-26,221.6000061035156,228.8000030517578,212.3999938964844,227.8000030517578,605298.0,[],[],[],0,,0,,-20.71,15.85154
@@ -347,7 +347,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2023-12-24,354.6000061035156,375.3999938964844,351.20001220703125,370.7999877929688,1140344.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 8: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-11.98,15.85154
 2023-12-31,360.0,386.0,360.0,373.2000122070313,658991.0,[],[],[],0,,0,,-11.98,15.85154
 2024-01-07,373.2000122070313,377.3999938964844,342.20001220703125,369.0,1734784.0,[],[],[],0,,0,,-11.98,15.85154
-2024-01-14,370.2000122070313,435.7999877929688,369.0,433.0,2827964.0,[],[],['RSI_OVERBOUGHT'],0,,4,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-11.98,15.85154
+2024-01-14,370.2000122070313,435.7999877929688,369.0,433.0,2827964.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,-11.98,15.85154
 2024-01-21,431.6000061035156,450.2000122070313,428.2000122070313,442.3999938964844,1526893.0,[],[],[],0,,0,,-11.98,15.85154
 2024-01-28,450.2000122070313,471.2000122070313,439.2000122070313,467.6000061035156,1562206.0,[],[],[],0,,0,,-11.98,15.85154
 2024-02-04,466.0,493.0,457.6000061035156,466.7999877929688,2164368.0,[],[],[],0,,0,,-11.98,15.85154
@@ -459,7 +459,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-02-15,417.6000061035156,428.0,390.1000061035156,399.7000122070313,1644937.0,[],[],[],0,,0,,90.99,210.044098
 2026-02-22,403.0,407.0,372.2999877929688,392.8999938964844,2115640.0,['hammer'],['hammer'],[],2,score 7: RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel · last report beat | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,89.92,210.044098
 2026-03-01,394.0,394.1000061035156,357.5,363.7999877929688,1482740.0,[],[],[],0,,0,,89.92,210.044098
-2026-03-08,361.0,376.0,234.8999938964844,234.8999938964844,4139088.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],4,score 12: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,89.92,210.044098
+2026-03-08,361.0,376.0,234.8999938964844,234.8999938964844,4139088.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 12: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 · last report beat | not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,89.92,210.044098
 2026-03-15,234.0,272.29998779296875,233.5,268.20001220703125,3197514.0,[],[],[],0,,0,,89.92,210.044098
 2026-03-22,269.1000061035156,303.70001220703125,268.6000061035156,287.6000061035156,2442022.0,[],[],[],0,,0,,89.92,210.044098
 2026-03-29,277.29998779296875,295.1000061035156,271.20001220703125,288.0,1171620.0,[],[],[],0,,0,,89.92,210.044098

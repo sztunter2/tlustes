@@ -73,7 +73,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2018-09-23,4886.534563710841,4951.407911103029,4728.839857079812,4941.42724609375,2755567.0,['hammer'],['hammer'],[],2,score 3: volume ≥ 1.2× · no red arrow in 3 bars · trend score 3 | not ★5: no RSI oversold / engulfing,0,,71.3,
 2018-09-30,4926.457871794203,5040.236991491073,4759.780400652538,4982.34912109375,3292831.0,[],[],[],0,,0,,47.8,
 2018-10-07,4969.374080967667,5076.1672174737005,4690.213444579102,4742.1162109375,2950282.0,[],[],[],0,,0,,79.7,
-2018-10-14,4737.125352378756,4777.05055551722,4314.916459096675,4446.66943359375,3020058.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],4,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low at EMA50 / EMA200 · low of 55-bar channel · RSI(14) ≤ 35,0,,79.7,
+2018-10-14,4737.125352378756,4777.05055551722,4314.916459096675,4446.66943359375,3020058.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low at EMA50 / EMA200 · low of 55-bar channel · RSI(14) ≤ 35,0,,79.7,
 2018-10-21,4375.802605466092,4584.411408043203,4343.86244046269,4501.56640625,2298623.0,[],[],[],0,,0,,79.7,
 2018-10-28,4492.5833837661385,4526.519805683057,4321.902975721949,4449.66357421875,3158210.0,[],[],[],0,,0,,79.7,
 2018-11-04,4449.663328202181,4827.955114244715,4449.663328202181,4763.07666015625,4004879.0,['engulfing'],['engulfing'],[],2,score 4: drop 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars,0,,79.7,
@@ -475,7 +475,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-06-07,5350.0,5470.0,5310.0,5455.0,5971141.0,[],[],[],0,,0,,165.0,705.489764
 2026-06-14,5470.0,5755.0,5450.0,5660.0,10404776.0,[],[],[],0,,0,,165.0,705.489764
 2026-06-21,5660.0,5820.0,5650.0,5805.0,14451870.0,[],[],[],0,,0,,165.0,705.489764
-2026-06-28,5810.0,5815.0,5790.0,5810.0,12405456.0,[],[],"['shooting_star', 'hanging_man']",0,,4,score 10: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: no RSI overbought / bearish engulfing · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,165.0,705.489764
+2026-06-28,5810.0,5815.0,5790.0,5810.0,12405456.0,[],[],"['shooting_star', 'hanging_man']",0,,3,score 10: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: no RSI overbought / bearish engulfing · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,165.0,705.489764
 2026-07-05,5805.0,5820.0,5800.0,5820.0,7463922.0,[],[],[],0,,0,,165.0,705.489764
 2026-07-12,5820.0,5820.0,5810.0,5810.0,10037823.0,[],[],[],0,,0,,165.0,705.489764
 2026-07-19,5815.0,5840.0,5810.0,5820.0,5189583.0,[],[],[],0,,0,,165.0,705.489764

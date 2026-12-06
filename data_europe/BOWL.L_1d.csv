@@ -1,7 +1,7 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,sps,bps
 2024-12-13,339.5,342.5,336.5,336.5,177922.0,[],[],[],0,,0,,15.25,124.828561,86.15571
 2024-12-16,336.0,338.5,331.0,333.5,280183.0,[],[],[],0,,0,,15.25,133.331124,88.448159
-2024-12-17,311.5,325.0,295.0,295.0,2801730.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 10: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,15.25,133.331124,88.448159
+2024-12-17,311.5,325.0,295.0,295.0,2801730.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 10: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,15.25,133.331124,88.448159
 2024-12-18,299.0,304.0,293.5,302.0,1961861.0,[],[],[],0,,0,,15.25,133.331124,88.448159
 2024-12-19,299.5,303.0,295.5,301.0,2910158.0,[],[],[],0,,0,,15.25,133.331124,88.448159
 2024-12-20,300.0,302.0,291.5,295.5,1441825.0,[],[],[],0,,0,,15.25,133.331124,88.448159
@@ -435,7 +435,7 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-03,271.0,283.0,271.0,280.0,284717.0,[],[],[],0,,0,,13.7,145.865052,93.598977
 2026-09-04,279.5,283.5,273.5,281.5,194293.0,[],[],[],0,,0,,13.7,145.865052,93.598977
 2026-09-07,273.0,281.0,263.0,264.5,1377240.0,[],[],[],0,,0,,13.7,145.865052,93.598977
-2026-09-08,264.0,266.0,249.5,249.5,1353498.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 11: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,13.7,145.865052,93.598977
+2026-09-08,264.0,266.0,249.5,249.5,1353498.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 11: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,13.7,145.865052,93.598977
 2026-09-09,250.0,257.5,245.0,247.0,1073629.0,[],[],[],0,,0,,13.7,145.865052,93.598977
 2026-09-10,245.0,253.5559997558593,245.0,250.5,2095267.0,['engulfing'],['engulfing'],[],2,score 7: drop 5 bars ≥ 2 ATR · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,13.7,145.865052,93.598977
 2026-09-11,250.0,251.5,246.5,246.5,1775594.0,[],[],[],0,,0,,13.7,145.865052,93.598977
