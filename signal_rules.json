@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T19:11:01Z",
+  "generated": "2026-12-10T19:44:43Z",
   "signal_rules": "patterns on bars with volume >= 0.8x its 20-bar average and no downtrend filter; RSI_OVERSOLD = RSI(14) crossing below 30 on that volume",
   "bearish_rules": "bear_patterns: shooting star, hanging man, dark cloud cover, evening star or bearish engulfing on a bar with volume >= 0.8x its 20-bar average and RSI(14) >= 60; RSI_OVERBOUGHT = RSI(14) crossing above 70 on that volume",
   "downtrend_method": "none",
@@ -8,8 +8,8 @@
     "5": "Strong: score >= 11, RSI oversold or bullish engulfing, liquid, price >= 3, not after a 20-bar drop of 25%, not below EMA200, last report not a miss",
     "4": "Good: score >= 10, a candle pattern (or RSI oversold on weekly / monthly), liquid",
     "3": "Medium: score >= 10",
-    "2": "Weak: score >= 1",
-    "1": "Risky: score under 1"
+    "2": "Weak: score >= 7",
+    "1": "Risky: score under 7"
   },
   "strength_limits": "thresholds above are daily; weekly / monthly have their own (strength_thresholds). A ladder t5 >= t4 >= t3: a higher score never gives a lower level, a signal that misses the 4 / 5 conditions is 3",
   "strength_score": "1 point each: drop 5 bars >= 2 ATR, drop 20 bars >= 3 ATR, RSI(2) < 15 / < 10 / < 5, volume >= 1.2x / 1.5x / 2x, volume <= 1x, ADX >= 20 with +DI > -DI, EPS growing y/y, pattern + RSI oversold, no red arrow in 3 bars, S&P 500 member, low within 1 ATR of EMA50 / EMA200, low 20% of the 55-bar channel, trend score 3, RSI(14) <= 35, last report beat",
@@ -17,8 +17,8 @@
     "5": "score >= 9, RSI overbought or bearish engulfing, liquid, not after a 20-bar rise of 25%, below EMA200, last report not a beat",
     "4": "score >= 9, a bearish candle pattern, liquid",
     "3": "score >= 9",
-    "2": "score >= 1",
-    "1": "score under 1"
+    "2": "score >= 7",
+    "1": "score under 7"
   },
   "bear_strength_score": "the mirror of strength_score (rise, RSI(2) > 85 / 90 / 95, -DI > +DI, EPS falling, ...)",
   "strength_thresholds": {
@@ -27,13 +27,13 @@
         "t5": 11,
         "t4": 10,
         "t3": 10,
-        "t2": 1
+        "t2": 7
       },
       "bear": {
         "t5": 9,
         "t4": 9,
         "t3": 9,
-        "t2": 1
+        "t2": 7
       }
     },
     "1w": {
@@ -41,13 +41,13 @@
         "t5": 13,
         "t4": 13,
         "t3": 11,
-        "t2": 1
+        "t2": 6
       },
       "bear": {
         "t5": 12,
         "t4": 12,
         "t3": 10,
-        "t2": 1
+        "t2": 7
       }
     },
     "1M": {
@@ -55,13 +55,13 @@
         "t5": 11,
         "t4": 11,
         "t3": 8,
-        "t2": 1
+        "t2": 5
       },
       "bear": {
         "t5": 11,
         "t4": 11,
         "t3": 10,
-        "t2": 1
+        "t2": 7
       }
     }
   }
