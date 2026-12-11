@@ -155,4 +155,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-22,29.600000381469727,30.5,22.39999961853028,23.0,17750.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],3,score 11: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars,0,,0.07125,4.822364
 2026-11-29,23.0,24.700000762939453,21.299999237060547,24.100000381469727,14204.0,[],[],[],0,,0,,0.07125,4.822364
 2026-12-06,24.5,27.299999237060547,22.899999618530277,23.899999618530277,32507.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 8: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars,0,,0.07125,4.822364
-2026-12-13,23.5,25.200000762939453,23.5,23.899999618530277,30880.0,[],[],[],0,,0,,0.07125,4.822364
+2026-12-13,23.5,25.200000762939453,22.299999237060547,23.299999237060547,32436.0,[],[],[],0,,0,,0.07125,4.822364

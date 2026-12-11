@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm
-2024-12-05,533.0,544.0,532.0,534.0,145755.0,[],[],[],0,,0,,0.0
-2024-12-06,533.0,537.5,529.0,529.0,112059.0,[],[],[],0,,0,,0.0
 2024-12-09,529.0,531.5,509.5,513.5,206375.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 8: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200 · not ★5: last report missed,0,,0.0
 2024-12-10,511.0,513.0,502.0,503.5,193022.0,[],[],[],0,,0,,0.0
 2024-12-11,500.0,509.5,498.3999938964844,509.5,235872.0,[],[],[],0,,0,,0.0
@@ -498,4 +496,6 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-04,793.5,803.0,789.5,790.0,215174.0,['inverted_hammer'],['inverted_hammer'],[],1,score 3: EPS growing y/y · no red arrow in 3 bars · last report beat | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,0.0
 2026-12-07,780.5,786.5,763.5,774.0,187171.0,[],[],[],0,,0,,0.0
 2026-12-08,788.0,788.0,766.0,766.0,149967.0,[],[],[],0,,0,,0.0
-2026-12-09,766.5,769.5,747.5,757.0,225277.0,[],[],[],0,,0,,0.0
+2026-12-09,766.5,769.5,747.5,757.0,235149.0,[],[],[],0,,0,,0.0
+2026-12-10,754.0,762.5,748.5,760.5,130152.0,[],[],[],0,,0,,0.0
+2026-12-11,742.5,751.5,737.5,749.0,181864.0,[],[],[],0,,0,,0.0

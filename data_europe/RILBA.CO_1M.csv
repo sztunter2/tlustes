@@ -309,4 +309,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,1797.0,1874.0,1797.0,1832.0,673249.0,[],[],[],0,,0,,96.45,12.0,488.05846
 2026-10-01,1836.0,1896.0,1675.0,1755.0,610125.0,[],[],['engulfing'],0,,1,score 4: rise 20 bars ≥ 3 ATR · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,96.45,12.0,488.05846
 2026-11-01,1747.0,1891.0,1726.0,1778.0,444644.0,[],[],[],0,,0,,100.55,12.0,488.05846
-2026-12-01,1785.0,1790.0,1716.0,1730.0,158810.0,[],[],['engulfing'],0,,1,score 5: rise 20 bars ≥ 3 ATR · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,100.55,12.0,499.740163
+2026-12-01,1785.0,1790.0,1646.0,1656.0,272624.0,[],[],['engulfing'],0,,1,score 3: rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · no green arrow in 3 bars | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,100.55,12.0,499.740163

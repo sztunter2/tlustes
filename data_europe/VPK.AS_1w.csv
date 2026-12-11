@@ -498,4 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-22,54.79999923706055,55.04999923706055,52.75,52.75,546697.0,[],[],[],0,,0,,,2.52,28.791377
 2026-11-29,53.0,53.79999923706055,51.75,53.0,668096.0,[],[],[],0,,0,,,2.52,28.791377
 2026-12-06,53.34999847412109,56.54999923706055,53.09999847412109,56.0,888759.0,[],[],[],0,,0,,,2.52,28.791377
-2026-12-13,57.400001525878906,59.09999847412109,57.400001525878906,58.70000076293945,619683.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,,2.52,28.791377
+2026-12-13,57.400001525878906,59.09999847412109,57.20000076293945,57.54999923706055,896767.0,[],[],"['shooting_star', 'RSI_OVERBOUGHT']",0,,2,score 8: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200 · not ★5: last report beat,,2.52,28.791377

@@ -319,4 +319,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,208.0,213.6000061035156,191.8000030517578,198.3999938964844,4413124.0,[],[],[],0,,0,,6.1,1.6,30.216814,31.28731
 2026-10-01,197.5,252.0,194.1000061035156,248.0,5378332.0,['engulfing'],['engulfing'],[],2,"score 5: volume ≥ 1.2× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · low at EMA50 / EMA200 · trend score 3",0,,6.1,1.6,30.216814,31.28731
 2026-11-01,246.0,253.6000061035156,229.0,238.0,4524505.0,[],[],[],0,,0,,6.1,1.6,30.216814,31.28731
-2026-12-01,236.3999938964844,255.1999969482422,235.1999969482422,253.3999938964844,1317327.0,['engulfing'],['engulfing'],[],1,"score 4: ADX ≥ 20, +DI > −DI · EPS growing y/y · no red arrow in 3 bars · trend score 3 | not ★5: last report missed",0,,6.3,1.6,31.21768,32.792635
+2026-12-01,236.3999938964844,255.1999969482422,235.1999969482422,249.0,1609176.0,['engulfing'],['engulfing'],[],1,"score 4: ADX ≥ 20, +DI > −DI · EPS growing y/y · no red arrow in 3 bars · trend score 3 | not ★5: last report missed",0,,6.3,1.6,31.21768,32.792635

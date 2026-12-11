@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,sps,bps
-2023-08-22,8.399999618530273,8.5,8.399999618530273,8.5,29.0,[],[],[],0,,0,,0.0,17.149749,32.016824
-2023-08-23,8.5,8.5,8.5,8.5,20.0,[],[],[],0,,0,,0.0,17.149749,32.016824
 2023-09-01,8.399999618530273,8.800000190734863,8.399999618530273,8.800000190734863,26.0,[],[],[],0,,0,,0.0,17.149749,32.016824
 2023-09-05,8.800000190734863,8.800000190734863,8.800000190734863,8.800000190734863,30.0,[],[],[],0,,0,,0.0,17.149749,32.016824
 2023-09-11,8.399999618530273,8.399999618530273,8.399999618530273,8.399999618530273,21.0,[],[],[],0,,0,,0.0,17.149749,32.016824
@@ -499,3 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-07,1.1239999532699585,1.1239999532699585,1.062000036239624,1.1200000047683716,5463.0,['hammer'],['hammer'],[],3,score 10: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · pattern + RSI oversold · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,0.0,0.706481,0.10373
 2026-12-08,1.1200000047683716,1.1200000047683716,1.0019999742507937,1.0959999561309814,6371.0,['rebound'],['rebound'],[],2,score 9: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,0.0,0.706481,0.10373
 2026-12-09,1.090000033378601,1.090000033378601,1.0019999742507937,1.0499999523162842,4612.0,[],[],[],0,,0,,0.0,0.706481,0.10373
+2026-12-10,1.0080000162124634,1.027999997138977,0.8529999852180481,0.8799999952316284,70661.0,[],[],[],0,,0,,0.0,0.706481,0.10373
+2026-12-11,0.8640000224113464,0.9380000233650208,0.8640000224113464,0.871999979019165,11303.0,['inverted_hammer'],['inverted_hammer'],[],2,score 9: drop 5 bars ≥ 2 ATR · drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,0.0,0.706481,0.10373

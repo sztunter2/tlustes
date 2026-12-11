@@ -322,4 +322,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,407.9311374759241,502.3899841308594,400.48170129346994,476.2000122070313,22030101.0,[],[],[],0,,0,,30.6074
 2026-10-01,476.2000122070313,574.2000122070312,466.1000061035156,518.0,21679363.0,[],[],[],0,,0,,60.43256
 2026-11-01,520.0,527.0,401.3999938964844,464.7999877929688,19795412.0,[],[],['engulfing'],0,,1,score 5: rise 20 bars ≥ 3 ATR · volume ≤ 1× · no green arrow in 3 bars · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,60.43256
-2026-12-01,472.6000061035156,495.8999938964844,455.0,487.1000061035156,6121987.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 7: rise 20 bars ≥ 3 ATR · volume ≤ 1× · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,60.43256
+2026-12-01,472.6000061035156,495.8999938964844,445.8999938964844,448.3999938964844,7455360.0,[],[],[],0,,0,,60.43256

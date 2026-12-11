@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2024-12-05,806.0,810.0,801.0,810.0,2741.0,[],[],[],0,,0,,14.5,224.630905
-2024-12-06,808.0,860.0,806.0,860.0,4083.0,[],[],[],0,,0,,14.5,224.630905
 2024-12-09,850.0,900.0,839.0,900.0,2687.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 12: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: above EMA200,14.5,224.630905
 2024-12-10,898.0,900.0,877.0,898.0,2816.0,[],[],['hanging_man'],0,,4,score 12: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,14.5,224.630905
 2024-12-11,890.0,898.0,869.0,895.0,1047.0,[],[],[],0,,0,,14.5,224.630905
@@ -499,3 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-07,741.0,747.0,736.0,736.0,1134.0,[],[],[],0,,0,,17.8,262.080896
 2026-12-08,741.0,747.0,734.0,734.0,1012.0,[],[],[],0,,0,,17.8,262.080896
 2026-12-09,739.0,750.0,735.0,739.0,1619.0,[],[],[],0,,0,,17.8,262.080896
+2026-12-10,737.0,755.0,734.0,749.0,1609.0,[],[],[],0,,0,,17.8,262.080896
+2026-12-11,749.0,749.0,735.0,745.0,983.0,[],[],[],0,,0,,17.8,262.080896
