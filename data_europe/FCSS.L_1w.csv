@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,sps,bps
-2017-05-21,197.17223737532075,200.16571044921875,194.77740866325067,198.0702667236328,2522060.0,[],[],[],0,,0,,1.8,,
-2017-05-28,197.17221939945384,203.9574880127727,197.17221939945384,202.85987854003903,2028695.0,[],[],[],0,,0,,1.8,,
 2017-06-04,203.5583753845241,204.35664747907484,201.06374575532664,203.9575042724609,2911962.0,[],[],['hanging_man'],0,,1,score 6: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,1.8,,
 2017-06-11,203.8577309126854,211.8403891553887,201.06376377350003,210.6429901123047,2400955.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 10: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≤ 1× · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200,1.8,,
 2017-06-18,211.4412641591116,212.9380459086922,206.5518627900344,207.54969787597656,5287381.0,[],[],[],0,,0,,1.8,,
@@ -498,4 +496,6 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-22,227.0,232.0,214.0,214.0,2779527.0,[],[],[],0,,0,,9.0,0.30307,3.061215
 2026-11-29,213.5,224.2350006103516,210.5,222.5,2798101.0,['piercing_line'],['piercing_line'],[],1,score 3: volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,9.0,0.30307,3.061215
 2026-12-06,226.5,229.0,218.5,223.5,2816086.0,[],[],[],0,,0,,9.0,0.30307,3.061215
-2026-12-13,228.5,230.0,219.5,230.0,2077310.0,[],[],[],0,,0,,9.0,0.30307,3.061215
+2026-12-13,228.5,230.0,219.5,230.0,2077316.0,[],[],[],0,,0,,9.0,0.30307,3.061215
+2026-12-20,224.5,231.0,224.4980010986328,226.0,3413847.0,['inverted_hammer'],['inverted_hammer'],[],1,score 3: drop 20 bars ≥ 3 ATR · no red arrow in 3 bars · low of 55-bar channel | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,9.0,0.30307,3.061215
+2026-12-27,228.0,233.5,225.5,231.41400146484372,2117268.0,[],[],[],0,,0,,9.0,0.30307,3.061215

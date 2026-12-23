@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-05-21,10.77419153870283,10.849451987685912,10.452079570209891,10.602599143981934,980172.0,[],[],[],0,,0,,,,
-2017-05-28,10.786233851682177,10.834400072229917,10.596578855862145,10.753118515014648,703181.0,[],[],[],0,,0,,,,
 2017-06-04,10.777201652526855,11.192634896569723,10.656788316953149,11.138447761535645,547828.0,[],[],[],0,,0,,,,
 2017-06-11,11.198655816948303,11.430456083844495,10.903637643931544,11.31907081604004,846872.0,[],[],[],0,,0,,,,
 2017-06-18,11.41540397758945,11.41540397758945,10.837410926818848,10.837410926818848,830817.0,[],[],[],0,,0,,,,
@@ -499,3 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-29,18.6299991607666,19.90999984741211,18.26000022888184,19.8799991607666,1081451.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · EPS falling y/y · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: above EMA200,,1.7121,10.784773
 2026-12-06,20.200000762939453,20.280000686645508,19.51000022888184,20.13999938964844,1407235.0,[],[],['hanging_man'],0,,2,score 8: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · EPS falling y/y · pattern + RSI overbought · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: no RSI overbought / bearish engulfing · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,,1.7121,10.784773
 2026-12-13,20.200000762939453,20.479999542236328,19.8799991607666,20.07999992370605,1080614.0,[],[],[],0,,0,,,1.7121,10.784773
+2026-12-20,20.040000915527344,20.15999984741211,19.559999465942383,19.729999542236328,1020449.0,[],[],[],0,,0,,,1.7121,10.784773
+2026-12-27,19.799999237060547,20.540000915527344,19.479999542236328,20.459999084472656,813453.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 7: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200,,1.7121,10.784773

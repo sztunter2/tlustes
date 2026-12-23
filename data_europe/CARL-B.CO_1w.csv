@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-05-21,555.7644107125022,559.6782445907593,534.6298395978273,538.1521606445312,1372527.0,[],[],"['evening_star', 'engulfing']",0,,1,score 4: rise 20 bars ≥ 3 ATR · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200 · not ★5: last report beat,26.22,10.0,
-2017-05-28,540.5006114891353,561.6352620158162,539.7178444920474,559.6783447265625,908762.0,[],[],[],0,,0,,26.22,10.0,
 2017-06-04,555.7644743456619,571.4198779732541,552.6333989849772,570.2457275390625,1217384.0,[],[],[],0,,0,,26.22,10.0,
 2017-06-11,570.6371199337892,574.1595776724965,556.9386686197917,557.721435546875,990342.0,[],[],[],0,,0,,26.22,10.0,
 2017-06-18,555.7644198803191,569.4629247440314,550.2850523603723,567.1146240234375,1290007.0,['piercing_line'],['piercing_line'],['RSI_OVERBOUGHT'],1,"score 3: ADX ≥ 20, +DI > −DI · trend score 3 · last report beat | not ★5: no RSI oversold / engulfing",1,score 3: rise 20 bars ≥ 3 ATR · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200 · not ★5: last report beat,26.22,10.0,
@@ -498,4 +496,6 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-22,1021.5,1028.5,976.2000122070312,985.5999755859376,1155698.0,[],[],['engulfing'],0,,1,score 4: EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · last report missed | not ★5: above EMA200,,29.0,317.237967
 2026-11-29,973.7999877929688,1013.0,973.7999877929688,988.5999755859376,1330330.0,[],[],[],0,,0,,,29.0,317.237967
 2026-12-06,988.0,1018.0,966.2000122070312,1011.0,1350901.0,[],[],[],0,,0,,,29.0,317.237967
-2026-12-13,1013.5,1025.5,1005.0,1013.0,1163538.0,[],[],[],0,,0,,,29.0,317.237967
+2026-12-13,1013.5,1025.5,1005.0,1013.0,1166422.0,[],[],[],0,,0,,,29.0,317.237967
+2026-12-20,1011.5,1042.5,1008.5,1029.0,1897465.0,['engulfing'],['engulfing'],[],1,"score 5: volume ≥ 1.2× · volume ≥ 1.5× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 | not ★5: last report missed",0,,,29.0,317.237967
+2026-12-27,1028.0,1035.5,1011.0,1033.0,373758.0,[],[],[],0,,0,,,29.0,317.237967

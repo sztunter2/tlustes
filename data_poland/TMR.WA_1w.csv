@@ -1,6 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm
-2016-06-05,110.0,110.0,110.0,110.0,50.0,[],[],[],0,,0,,0.0
-2016-06-12,114.0,120.0,114.0,120.0,506.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200,0.0
 2016-06-19,126.0,126.0,125.0,125.0,150.0,[],[],[],0,,0,,0.0
 2016-06-26,130.0,130.0,130.0,130.0,66.0,[],[],[],0,,0,,0.0
 2016-07-03,128.0,128.0,128.0,128.0,22.0,[],[],[],0,,0,,0.0
@@ -499,3 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-11-29,71.5,72.0,59.0,72.0,555.0,['hammer'],['hammer'],[],1,score 4: volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: below EMA200,0,,0.0
 2026-12-06,75.0,79.0,70.0,70.0,132.0,[],[],[],0,,0,,0.0
 2026-12-13,75.0,77.0,69.5,69.5,420.0,[],[],[],0,,0,,0.0
+2026-12-20,70.5,76.0,70.5,75.0,48.0,[],[],[],0,,0,,0.0
+2026-12-27,75.0,75.0,64.0,67.5,165.0,[],[],[],0,,0,,0.0
