@@ -475,4 +475,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-06,0.0023050000891089,0.0024349999148398,0.0020119999535381,0.0021579999011009,42436608.0,[],[],[],0,,0,
 2026-12-13,0.0021579999011009,0.0025619999505579,0.0021279999054968,0.0023860000073909,22861912.0,['engulfing'],['engulfing'],[],1,score 2: volume ≥ 1.2× · no red arrow in 3 bars | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,
 2026-12-20,0.0023860000073909,0.0025780000723898,0.0021760000381618,0.0023829999845474,20634015.0,[],[],[],0,,0,
-2026-12-27,0.0023829999845474,0.0024321337696164,0.002195999957621,0.0024126204662024,13362456.0,"['hammer', 'engulfing']","['hammer', 'engulfing']",[],1,score 3: volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,
+2026-12-27,0.0023829999845474,0.0024353007320314,0.002195999957621,0.0024272385053336,15583009.0,"['hammer', 'engulfing']","['hammer', 'engulfing']",[],1,score 3: volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars | not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,

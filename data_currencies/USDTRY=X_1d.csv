@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why
-2025-01-17,35.54610061645508,35.56932830810547,35.517311096191406,35.54610061645508,0.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 8: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200
 2025-01-20,35.547271728515625,35.60047912597656,35.542999267578125,35.547271728515625,0.0,[],[],[],0,,0,
 2025-01-21,35.580101013183594,35.62990188598633,35.550880432128906,35.580101013183594,0.0,[],[],[],0,,0,
 2025-01-22,35.6348991394043,35.65851974487305,35.61402893066406,35.6348991394043,0.0,[],[],[],0,,0,
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-18,51.39350128173828,51.41730880737305,51.37749862670898,51.406471252441406,0.0,[],[],[],0,,0,
 2026-12-21,51.32611846923828,51.442378997802734,51.32215881347656,51.319068908691406,0.0,['inverted_hammer'],['inverted_hammer'],[],1,"score 4: volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 | not ★5: no RSI oversold / engulfing",0,
 2026-12-22,51.462501525878906,51.46736907958984,51.44499969482422,51.45920181274414,0.0,[],[],['hanging_man'],0,,1,score 5: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200
-2026-12-23,51.48329925537109,51.49225997924805,51.38930130004883,51.48590087890625,0.0,[],[],[],0,,0,
+2026-12-23,51.48751068115234,51.49237823486328,51.44100189208984,51.48566055297852,0.0,[],[],['hanging_man'],0,,1,score 5: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200
+2026-12-24,51.60538101196289,51.64789962768555,51.34469985961914,51.610198974609375,0.0,[],[],[],0,,0,
