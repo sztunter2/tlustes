@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm
-2024-12-26,955.5,955.5,948.5,949.0,4346.0,[],[],[],0,,0,,0.0
 2024-12-27,965.0,1043.0,965.0,1043.0,8387.0,[],[],[],0,,0,,0.0
 2024-12-30,1040.0,1040.0,1025.0,1025.0,3928.0,[],[],[],0,,0,,0.0
 2024-12-31,1020.0,1020.0,970.0,1017.0,3918.0,[],[],[],0,,0,,0.0
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-21,224.6999969482422,224.6999969482422,222.1000061035156,222.6000061035156,1574.0,[],[],[],0,,0,,0.0
 2026-12-22,220.3000030517578,220.3000030517578,220.0,220.3000030517578,1741.0,['hammer'],['hammer'],[],1,score 3: volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,0.0
 2026-12-23,220.3000030517578,220.3000030517578,209.3000030517578,211.0,4114.0,[],[],[],0,,0,,0.0
+2026-12-24,201.1999969482422,217.3000030517578,201.1999969482422,217.3000030517578,5316.0,['piercing_line'],['piercing_line'],[],1,score 4: volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars | not ★5: no RSI oversold / engulfing · not ★5: below EMA200,0,,0.0

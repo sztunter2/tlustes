@@ -411,4 +411,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-06,59992.19921875,61290.79296875,40427.12890625,46454.0859375,4831092209.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 10: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,
 2026-12-13,46454.0859375,50932.1171875,45808.28125,47672.10546875,1333346250.0,[],[],[],0,,0,
 2026-12-20,47672.10546875,47915.3984375,42588.0234375,46411.69921875,1389203589.0,['hammer'],['hammer'],[],2,score 6: drop 5 bars ≥ 2 ATR · RSI(2) < 15 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,
-2026-12-27,46411.69921875,49760.22265625,44617.99609375,49291.89453125,653278739.0,[],[],[],0,,0,
+2026-12-27,46411.69921875,49861.9453125,44617.99609375,49829.15625,803267442.0,[],[],[],0,,0,

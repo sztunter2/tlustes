@@ -498,4 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-21,51.32611846923828,51.442378997802734,51.32215881347656,51.319068908691406,0.0,['inverted_hammer'],['inverted_hammer'],[],1,"score 4: volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 | not ★5: no RSI oversold / engulfing",0,
 2026-12-22,51.462501525878906,51.46736907958984,51.44499969482422,51.45920181274414,0.0,[],[],['hanging_man'],0,,1,score 5: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200
 2026-12-23,51.48751068115234,51.49237823486328,51.44100189208984,51.48566055297852,0.0,[],[],['hanging_man'],0,,1,score 5: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≤ 1× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200
-2026-12-24,51.60538101196289,51.64789962768555,51.34469985961914,51.610198974609375,0.0,[],[],[],0,,0,
+2026-12-24,51.59410095214844,51.63600158691406,51.59410095214844,51.616798400878906,0.0,[],[],[],0,,0,
