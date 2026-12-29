@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-06-04,156.5,162.0,155.0,156.5,90570.0,[],[],[],0,,0,,6.85,6.75,
 2017-06-11,156.0,156.0,150.0,150.0,110994.0,[],[],[],0,,0,,6.85,6.75,
 2017-06-18,150.0,151.5,147.0,147.0,157607.0,[],[],[],0,,0,,6.85,6.75,
 2017-06-25,146.0,150.5,146.0,149.0,52612.0,['piercing_line'],['piercing_line'],[],1,score 3: volume ≤ 1× (no panic) · no red arrow in 3 bars · low at EMA50 / EMA200 | not ★5: no RSI oversold / engulfing · not ★5: last report missed,0,,6.85,6.75,
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-06,202.0,213.5,202.0,211.0,567315.0,[],[],[],0,,0,,11.99,11.0,29.685064
 2026-12-13,211.5,219.0,211.5,217.0,420196.0,[],[],[],0,,0,,11.99,11.0,29.685064
 2026-12-20,219.0,223.5,217.0,222.5,228665.0,[],[],[],0,,0,,11.99,11.0,29.685064
-2026-12-27,223.0,227.0,222.5,226.5,132902.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200 · not ★5: last report beat,11.99,11.0,29.685064
+2026-12-27,223.0,227.0,222.5,226.5,132902.0,[],[],[],0,,0,,11.99,11.0,29.685064
+2027-01-03,226.0,230.5,225.5,230.0,61758.0,[],[],[],0,,0,,11.99,11.0,29.685064

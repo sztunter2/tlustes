@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2017-06-04,1104.0,1123.0,1074.0,1123.0,1197169.0,[],[],[],0,,0,,31.0,
 2017-06-11,1125.0,1134.3199462890625,1095.0,1100.0,1315787.0,[],[],['engulfing'],0,,1,score 2: no green arrow in 3 bars · top of 55-bar channel | not ★5: above EMA200,31.0,
 2017-06-18,1103.0,1113.0,1065.0,1113.0,1638556.0,['hammer'],['hammer'],[],1,"score 4: volume ≥ 1.2× · ADX ≥ 20, +DI > −DI · low at EMA50 / EMA200 · trend score 3 | not ★5: no RSI oversold / engulfing",0,,31.0,
 2017-06-25,1113.0,1131.0,1104.0,1123.0,387332.0,[],[],[],0,,0,,31.0,
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,2246.0,2290.0,2204.0,2262.0,1035072.0,[],[],[],0,,0,,69.0,613.211627
 2026-12-20,2256.0,2282.0,2174.0,2242.0,1053922.0,[],[],[],0,,0,,69.0,613.211627
 2026-12-27,2234.0,2266.0,2186.0,2254.0,556109.0,[],[],[],0,,0,,69.0,613.211627
+2027-01-03,2238.0,2258.0,2232.0,2248.0,31092.0,[],[],[],0,,0,,69.0,613.211627

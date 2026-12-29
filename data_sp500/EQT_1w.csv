@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-06-04,30.60968971252441,30.78388786315918,29.461078643798828,29.825803756713867,20777205.0,[],[],[],0,,0,,0.07,0.065324,
 2017-06-11,29.59716987609864,30.90909194946289,28.6717472076416,30.751224517822266,29040582.0,['engulfing'],['engulfing'],[],1,score 5: volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · S&P 500 member · low of 55-bar channel | not ★5: below EMA200 · not ★5: last report missed,0,,0.07,0.065324,
 2017-06-18,31.203048706054688,32.172019958496094,30.511703491210938,31.99237823486328,22573791.0,[],[],[],0,,0,,0.07,0.065324,
 2017-06-25,30.21774673461914,30.626020431518555,27.01687431335449,30.587915420532227,112331631.0,['hammer'],['hammer'],[],1,score 5: volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · S&P 500 member | not ★5: no RSI oversold / engulfing · not ★5: below EMA200 · not ★5: last report missed,0,,0.07,0.065324,
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,50.08000183105469,52.0,48.91999816894531,49.22999954223633,43149900.0,['inverted_hammer'],['inverted_hammer'],[],1,score 5: no red arrow in 3 bars · S&P 500 member · low at EMA50 / EMA200 · low of 55-bar channel · last report beat | not ★5: no RSI oversold / engulfing,0,,4.04,0.665,40.709181
 2026-12-20,49.27000045776367,49.70000076293945,45.33000183105469,46.93000030517578,61346600.0,[],[],[],0,,0,,4.04,0.665,40.709181
 2026-12-27,47.040000915527344,48.86000061035156,46.290000915527344,48.75,25684000.0,[],[],[],0,,0,,4.04,0.665,40.709181
+2027-01-03,48.34999847412109,48.63999938964844,46.810001373291016,46.9900016784668,6319300.0,[],[],[],0,,0,,4.04,0.665,40.709181

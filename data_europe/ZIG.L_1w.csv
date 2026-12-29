@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2017-06-04,539.0,539.0,525.5,530.0,1062214.0,[],[],[],0,,0,,16.6,
 2017-06-11,528.0,537.0,514.0,535.0,2449470.0,[],[],[],0,,0,,16.6,
 2017-06-18,534.0,537.5,516.0,522.0,2030047.0,[],[],[],0,,0,,16.6,
 2017-06-25,526.0,543.0,522.5,524.5,384444.0,[],[],[],0,,0,,16.6,
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-06,425.5,477.5,425.5,476.0,3079115.0,[],[],[],0,,0,,27.0,486.127636
 2026-12-13,462.0,496.0,462.0,485.5,4160718.0,[],[],[],0,,0,,18.2,486.127636
 2026-12-20,489.5,493.0,460.5,485.0,6937098.0,[],[],[],0,,0,,18.2,486.127636
-2026-12-27,494.0,494.0,470.0,488.5,2776374.0,[],[],['hanging_man'],0,,1,score 5: RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · no green arrow in 3 bars · top of 55-bar channel | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,18.2,486.127636
+2026-12-27,494.0,494.0,470.0,488.5,2776374.0,[],[],['hanging_man'],0,,1,score 4: RSI(2) > 85 · RSI(2) > 90 · no green arrow in 3 bars · top of 55-bar channel | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,18.2,486.127636
+2027-01-03,486.5,491.5,483.0,490.5,39651.0,[],[],[],0,,0,,18.2,486.127636

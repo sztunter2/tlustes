@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-06-04,397.6000061035156,407.8999938964844,396.7999877929688,399.0,1089032.0,[],[],['shooting_star'],0,,1,score 4: rise 20 bars ≥ 3 ATR · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200 · not ★5: last report beat,17.67,6.0,
 2017-06-11,397.7999877929688,411.6000061035156,396.0,410.5,676726.0,[],[],[],0,,0,,17.67,6.0,
 2017-06-18,409.3999938964844,415.5,393.2999877929688,407.2000122070313,1169549.0,[],[],[],0,,0,,17.67,6.0,
 2017-06-25,408.5,434.5,405.1000061035156,428.0,1734869.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 8: rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · volume ≥ 1.2× · volume ≥ 1.5× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200 · not ★5: last report beat,17.67,6.0,
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,482.7999877929688,503.5,478.3999938964844,490.7999877929688,730609.0,[],[],[],0,,0,,29.74,4.0,197.638681
 2026-12-20,490.0,495.7999877929688,457.2000122070313,478.7999877929688,872600.0,[],[],[],0,,0,,29.74,4.0,197.638681
 2026-12-27,479.0,490.0,475.3999938964844,489.0,263928.0,[],[],[],0,,0,,29.74,4.0,197.638681
+2027-01-03,488.7999877929688,501.0,488.6000061035156,496.6000061035156,93294.0,[],[],[],0,,0,,29.74,4.0,197.638681

@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2017-06-04,13999.0,14075.0,13711.0,14039.0,3790.0,[],[],['hanging_man'],0,,1,score 4: RSI(2) > 85 · volume ≤ 1× · no green arrow in 3 bars · top of 55-bar channel | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,1000.0,
 2017-06-11,14001.0,14249.0,14001.0,14197.0,2023.0,[],[],[],0,,0,,1000.0,
 2017-06-18,14101.0,14601.0,13900.0,14601.0,3592.0,[],[],[],0,,0,,1000.0,
 2017-06-25,14499.0,15000.0,14403.0,14795.0,5159.0,[],[],['RSI_OVERBOUGHT'],0,,2,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200,1000.0,
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,16840.0,17020.0,16520.0,16520.0,830.0,['RSI_OVERSOLD'],['RSI_OVERSOLD'],[],2,score 7: drop 20 bars ≥ 3 ATR · RSI(2) < 15 · RSI(2) < 10 · volume ≤ 1× (no panic) · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: below EMA200,0,,1100.0,2430.623599
 2026-12-20,16780.0,16980.0,16080.0,16320.0,1494.0,[],[],[],0,,0,,1100.0,2430.623599
 2026-12-27,16640.0,16840.0,16500.0,16640.0,387.0,[],[],[],0,,0,,1100.0,2430.623599
+2027-01-03,16940.0,17100.0,16700.0,17100.0,898.0,[],[],[],0,,0,,1100.0,2430.623599

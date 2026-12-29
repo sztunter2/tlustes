@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,bps
-2017-06-04,710.0,730.0,706.0,728.5,1217384.0,[],[],[],0,,0,,26.22,10.0,
 2017-06-11,729.0,733.5,711.5,712.5,990342.0,[],[],[],0,,0,,26.22,10.0,
 2017-06-18,710.0,727.5,703.0,724.5,1290007.0,['piercing_line'],['piercing_line'],['RSI_OVERBOUGHT'],1,"score 3: ADX ≥ 20, +DI > −DI · trend score 3 · last report beat | not ★5: no RSI oversold / engulfing",1,score 3: rise 20 bars ≥ 3 ATR · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200 · not ★5: last report beat,26.22,10.0,
 2017-06-25,726.5,739.0,710.5,712.0,1429636.0,[],[],[],0,,0,,26.22,10.0,
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,1013.5,1025.5,1005.0,1013.0,1166422.0,[],[],[],0,,0,,,29.0,317.237967
 2026-12-20,1011.5,1042.5,1008.5,1029.0,1897465.0,['engulfing'],['engulfing'],[],1,"score 5: volume ≥ 1.2× · volume ≥ 1.5× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 | not ★5: last report missed",0,,,29.0,317.237967
 2026-12-27,1028.0,1035.5,1011.0,1034.5,457034.0,[],[],[],0,,0,,,29.0,317.237967
+2027-01-03,1030.0,1034.0,1016.0,1017.5,141067.0,[],[],[],0,,0,,,29.0,317.237967
