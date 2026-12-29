@@ -498,4 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-22,16.399999618530273,16.899999618530273,16.399999618530273,16.5,250.0,[],[],[],0,,0,,1.2,43.634329,17.006812
 2026-12-23,16.399999618530273,19.799999237060547,16.399999618530273,19.799999237060547,5155.0,[],[],[],0,,0,,1.2,43.634329,17.006812
 2026-12-28,19.799999237060547,19.799999237060547,17.600000381469727,17.600000381469727,97.0,[],[],[],0,,0,,1.2,43.634329,17.006812
-2026-12-29,17.0,19.200000762939453,17.0,19.0,636.0,['piercing_line'],['piercing_line'],[],1,"score 4: volume ≥ 1.2× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · low at EMA50 / EMA200 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity",0,,1.2,43.634329,17.006812
+2026-12-29,17.0,19.399999618530277,17.0,19.200000762939453,1282.0,['piercing_line'],['piercing_line'],[],1,"score 6: volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · low at EMA50 / EMA200 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity",0,,1.2,43.634329,17.006812

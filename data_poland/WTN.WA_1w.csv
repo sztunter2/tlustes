@@ -498,4 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,10.550000190734863,10.699999809265137,10.489999771118164,10.5,98139.0,[],[],[],0,,0,,0.0,11.681054
 2026-12-20,10.489999771118164,10.770000457763672,9.899999618530272,10.59000015258789,140236.0,['engulfing'],['engulfing'],[],1,score 4: drop 20 bars ≥ 3 ATR · volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel | not ★5: low liquidity · not ★5: below EMA200,0,,0.0,11.681054
 2026-12-27,10.5,10.59000015258789,10.170000076293944,10.199999809265137,118270.0,[],[],[],0,,0,,0.0,11.681054
-2027-01-03,10.170000076293944,10.170000076293944,9.979999542236328,10.079999923706056,118023.0,[],[],[],0,,0,,0.0,11.681054
+2027-01-03,10.170000076293944,10.1899995803833,9.979999542236328,10.15999984741211,128061.0,['hammer'],['hammer'],[],2,score 7: drop 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no red arrow in 3 bars · low of 55-bar channel · RSI(14) ≤ 35 | not ★5: no RSI oversold / engulfing · not ★5: low liquidity · not ★5: fell ≥ 25% in 20 bars · not ★5: below EMA200,0,,0.0,11.681054
