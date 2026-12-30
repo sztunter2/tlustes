@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2024-12-05,105.0,105.0,103.0,103.0,210809.0,[],[],[],0,,0,,2.33,26.70272
 2024-12-06,102.0,103.0,102.0,102.0,1638200.0,['inverted_hammer'],['inverted_hammer'],[],1,"score 4: volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · no red arrow in 3 bars · trend score 3 | not ★5: no RSI oversold / engulfing",0,,2.33,26.70272
 2024-12-09,103.0,103.0,103.0,103.0,802310.0,[],[],[],0,,0,,2.33,26.70272
 2024-12-10,103.0,103.0,102.0,103.0,2090814.0,['hammer'],['hammer'],['hanging_man'],1,"score 3: volume ≥ 1.2× · ADX ≥ 20, +DI > −DI · trend score 3 | not ★5: no RSI oversold / engulfing",1,score 4: rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200,2.33,26.70272
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-23,129.0,130.0,129.0,130.0,599898.0,[],[],[],0,,0,,3.03,39.486039
 2026-12-28,129.0,130.0,129.0,130.0,289631.0,[],[],[],0,,0,,3.03,39.486039
 2026-12-29,130.0,130.0,128.0,128.0,747404.0,[],[],[],0,,0,,3.03,39.486039
+2026-12-30,129.0,130.0,129.0,130.0,79067.0,[],[],[],0,,0,,3.03,39.486039

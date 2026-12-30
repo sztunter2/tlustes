@@ -169,4 +169,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-13,0.2108229994773864,0.2116159945726394,0.2096749991178512,0.2100220024585724,3461641.0,[],[],[],0,,0,
 2026-12-20,0.2100220024585724,0.2111999988555908,0.2052920013666153,0.2088080048561096,4023385.0,[],[],['hanging_man'],0,,1,score 5: rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · no green arrow in 3 bars · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: low liquidity · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200
 2026-12-27,0.2088080048561096,0.209866002202034,0.2057339996099472,0.2076790034770965,4595821.0,[],[],[],0,,0,
-2027-01-03,0.2076790034770965,0.209088996052742,0.2074944525957107,0.2078790515661239,1233899.0,[],[],[],0,,0,
+2027-01-03,0.2076790034770965,0.209088996052742,0.2061858028173446,0.2079812586307525,1894710.0,[],[],['hanging_man'],0,,1,score 5: rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · no green arrow in 3 bars · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: low liquidity · not ★5: rose ≥ 25% in 20 bars · not ★5: above EMA200

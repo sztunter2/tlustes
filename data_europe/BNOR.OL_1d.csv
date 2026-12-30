@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm
-2025-01-02,668.0,682.0,668.0,678.0,65565.0,[],[],[],0,,0,,0.0
 2025-01-03,680.0,690.0,674.0,686.0,70880.0,[],[],[],0,,0,,0.0
 2025-01-06,688.0,693.0,674.0,690.0,34696.0,[],[],[],0,,0,,0.0
 2025-01-07,691.0,692.0,682.0,687.0,60751.0,[],[],['engulfing'],0,,4,score 9: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · volume ≥ 1.2× · volume ≥ 1.5× · EPS falling y/y · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 · last report missed | not ★5: above EMA200,0.0
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-23,510.0,510.0,502.0,505.0,53183.0,[],[],[],0,,0,,145.83
 2026-12-28,502.0,514.0,501.0,512.0,63703.0,['engulfing'],['engulfing'],[],1,score 2: no red arrow in 3 bars · low of 55-bar channel | not ★5: below EMA200 · not ★5: last report missed,0,,145.83
 2026-12-29,516.0,524.0,515.0,524.0,40163.0,[],[],[],0,,0,,145.83
+2026-12-30,524.0,524.0,518.0,520.0,32995.0,[],[],[],0,,0,,145.83

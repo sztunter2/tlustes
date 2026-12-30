@@ -193,4 +193,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,13.34000015258789,13.529999732971191,11.81999969482422,11.829999923706056,29587100.0,[],[],[],0,,0,,2.38,1.56,13.678052
 2026-10-01,11.800000190734863,12.079999923706056,11.329999923706056,11.40999984741211,41297300.0,['rebound'],['rebound'],[],3,score 8: RSI(2) < 15 · RSI(2) < 10 · RSI(2) < 5 · volume ≥ 1.2× · EPS growing y/y · no red arrow in 3 bars · low of 55-bar channel · last report beat | not ★5: no RSI oversold / engulfing,0,,2.38,1.56,13.678052
 2026-11-01,11.5,12.06999969482422,10.600000381469728,11.220000267028809,42023400.0,[],[],[],0,,0,,2.38,1.56,13.678052
-2026-12-01,11.100000381469728,11.800000190734863,10.81999969482422,11.640000343322754,41566513.0,['engulfing'],['engulfing'],[],1,score 3: volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel | not ★5: last report missed,0,,2.3,1.56,13.603513
+2026-12-01,11.100000381469728,11.800000190734863,10.81999969482422,11.59000015258789,43809839.0,['engulfing'],['engulfing'],[],1,score 3: volume ≥ 1.2× · no red arrow in 3 bars · low of 55-bar channel | not ★5: last report missed,0,,2.3,1.56,13.603513

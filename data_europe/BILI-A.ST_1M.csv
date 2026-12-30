@@ -322,4 +322,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-09-01,146.39999389648438,155.6999969482422,143.0,144.3000030517578,1948833.0,[],[],[],0,,0,,10.0,5.8,53.997022
 2026-10-01,144.5,146.5,129.3000030517578,139.60000610351562,2548664.0,['hammer'],['hammer'],[],2,score 6: volume ≥ 1.2× · EPS growing y/y · no red arrow in 3 bars · low at EMA50 / EMA200 · trend score 3 · last report beat | not ★5: no RSI oversold / engulfing,0,,10.0,5.8,53.997022
 2026-11-01,138.5,152.1999969482422,137.5,146.60000610351562,1768068.0,['engulfing'],['engulfing'],[],2,score 6: volume ≤ 1× (no panic) · EPS growing y/y · no red arrow in 3 bars · low at EMA50 / EMA200 · trend score 3 · last report beat,0,,10.12,5.9,53.997022
-2026-12-01,147.89999389648438,158.3000030517578,146.0,158.10000610351562,1544357.0,[],[],[],0,,0,,10.12,5.9,57.409312
+2026-12-01,147.89999389648438,158.3000030517578,146.0,156.60000610351562,1593446.0,[],[],[],0,,0,,10.12,5.9,57.409312

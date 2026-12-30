@@ -498,4 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-24,1115.0,1140.0,1110.0,1116.0,44424.0,[],[],[],0,,0,,166.146,1188.816102
 2026-12-25,1116.0,1131.0,1106.0,1116.0,37952.0,[],[],[],0,,0,,166.146,1188.816102
 2026-12-28,1124.0,1131.0,1105.0,1110.0,54161.0,[],[],[],0,,0,,166.146,1188.816102
-2026-12-29,1110.0,1144.0,1105.0,1143.0,57572.0,['engulfing'],['engulfing'],[],1,score 2: no red arrow in 3 bars · low of 55-bar channel | not ★5: below EMA200,0,,166.146,1188.816102
+2026-12-29,1110.0,1154.0,1105.0,1137.0,96663.0,['engulfing'],['engulfing'],[],1,score 4: volume ≥ 1.2× · volume ≥ 1.5× · no red arrow in 3 bars · low of 55-bar channel | not ★5: below EMA200,0,,166.146,1188.816102

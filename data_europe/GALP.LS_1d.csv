@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,eps_ttm,dps_ttm,sps,bps
-2025-01-15,16.649999618530273,17.065000534057617,16.5049991607666,17.03499984741211,1226913.0,[],[],[],0,,0,,,0.564624,26.094901,5.85478
 2025-01-16,17.110000610351562,17.1200008392334,16.895000457763672,17.094999313354492,1084139.0,[],[],['hanging_man'],0,,2,score 8: rise 5 bars ≥ 2 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≤ 1× · no green arrow in 3 bars · high at EMA50 / EMA200 · top of 55-bar channel | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200 · not ★5: last report beat,,0.564624,26.094901,5.85478
 2025-01-17,17.21500015258789,17.440000534057617,17.19499969482422,17.274999618530273,1740980.0,[],[],['shooting_star'],0,,4,score 9: rise 5 bars ≥ 2 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: no RSI overbought / bearish engulfing · not ★5: above EMA200 · not ★5: last report beat,,0.564624,26.094901,5.85478
 2025-01-20,17.200000762939453,17.43000030517578,17.19499969482422,17.19499969482422,1048986.0,['inverted_hammer'],['inverted_hammer'],[],1,"score 5: volume ≤ 1× (no panic) · ADX ≥ 20, +DI > −DI · EPS growing y/y · low at EMA50 / EMA200 · last report beat | not ★5: no RSI oversold / engulfing",0,,,0.564624,26.094901,5.85478
@@ -499,3 +498,4 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-24,18.94499969482422,19.104999542236328,18.94499969482422,19.03499984741211,240572.0,[],[],[],0,,0,,,0.68,33.342498,6.478959
 2026-12-28,19.045000076293945,19.21999931335449,19.045000076293945,19.18000030517578,605357.0,[],[],[],0,,0,,,0.68,33.342498,6.478959
 2026-12-29,19.280000686645508,19.549999237060547,19.280000686645508,19.434999465942383,978063.0,[],[],[],0,,0,,,0.68,33.342498,6.478959
+2026-12-30,19.479999542236328,19.709999084472656,19.424999237060547,19.475000381469727,831437.0,[],[],[],0,,0,,,0.68,33.342498,6.478959

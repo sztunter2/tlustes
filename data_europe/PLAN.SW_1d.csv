@@ -1,5 +1,4 @@
 Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,strength_why,bear_strength,bear_strength_why,dps_ttm,bps
-2024-12-30,338.0,340.0,337.0,339.0,210.0,[],[],[],0,,0,,8.0,343.860386
 2025-01-03,337.0,340.0,337.0,340.0,60.0,[],[],[],0,,0,,8.0,343.860386
 2025-01-06,340.0,340.0,338.0,339.0,236.0,[],[],[],0,,0,,8.0,343.860386
 2025-01-07,338.0,340.0,338.0,339.0,347.0,[],[],[],0,,0,,8.0,343.860386
@@ -498,4 +497,5 @@ Date,Open,High,Low,Close,Volume,signal,bull_patterns,bear_patterns,strength,stre
 2026-12-22,431.0,433.0,429.0,433.0,612.0,[],[],[],0,,0,,10.0,391.038647
 2026-12-23,431.0,433.0,429.0,432.0,556.0,[],[],[],0,,0,,10.0,391.038647
 2026-12-28,433.0,433.0,431.0,432.0,428.0,[],[],[],0,,0,,10.0,391.038647
-2026-12-29,433.0,437.0,433.0,437.0,3661.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200,10.0,391.038647
+2026-12-29,433.0,437.0,433.0,437.0,3660.0,[],[],['RSI_OVERBOUGHT'],0,,3,score 11: rise 5 bars ≥ 2 ATR · rise 20 bars ≥ 3 ATR · RSI(2) > 85 · RSI(2) > 90 · RSI(2) > 95 · volume ≥ 1.2× · volume ≥ 1.5× · volume ≥ 2× · no green arrow in 3 bars · top of 55-bar channel · RSI(14) ≥ 65 | not ★5: above EMA200,10.0,391.038647
+2026-12-30,438.0,442.0,438.0,442.0,435.0,[],[],[],0,,0,,10.0,391.038647
